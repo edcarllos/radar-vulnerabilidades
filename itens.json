@@ -2083,7 +2083,8 @@
       "situacao": "urgente",
       "publicado_em": "2026-11-12",
       "cves_de": [
-        "USN-9065-1"
+        "USN-9065-1",
+        "USN-8611-2"
       ],
       "cves": [],
       "fontes": {
@@ -2167,6 +2168,61 @@
         {
           "t": "Debian DLA-4859-1",
           "u": "https://security-tracker.debian.org/tracker/DLA-4859-1"
+        }
+      ],
+      "bibliotecas": [
+        "libssl3",
+        "libssl3t64"
+      ]
+    },
+    {
+      "id": "openssl-2026-12",
+      "titulo": "OpenSSL: correções de dezembro",
+      "tecnologia": "openssl",
+      "tipo": "pacote",
+      "situacao": "urgente",
+      "publicado_em": "2026-12-03",
+      "cves_de": [
+        "USN-9466-1"
+      ],
+      "cves": [],
+      "fontes": {
+        "deb12": [
+          "openssl"
+        ],
+        "deb13": [
+          "openssl"
+        ],
+        "u2004": [
+          "openssl"
+        ],
+        "u2204": [
+          "openssl"
+        ],
+        "u2404": [
+          "openssl"
+        ],
+        "u2604": [
+          "openssl"
+        ]
+      },
+      "resumo": "Nove falhas no OpenSSL (CVSS até 8.1, prioridade média no Ubuntu): negação de serviço em CMS/PKCS#7, QUIC e registros TLSA, vazamento de memória e uma falha que pode permitir execução de código (CVE-2026-107493). Várias afetam só o OpenSSL 3.5 do Ubuntu 26.04.",
+      "afetadas": "openssl/libssl3 anteriores a 3.0.2-0ubuntu1.31 (22.04), 3.0.13-0ubuntu3.18 (24.04) e 3.5.5-1ubuntu3.8 (26.04). No Debian, parte dos CVEs ainda está sem correção ou foi classificada como sem impacto.",
+      "softwares": [
+        "TLS de todos os serviços web, e-mail e VPN",
+        "Validação de assinaturas S/MIME e CMS"
+      ],
+      "mitigacao": [
+        "Reiniciar serviços TLS após atualizar (needrestart lista os processos)"
+      ],
+      "referencias": [
+        {
+          "t": "Ubuntu USN-9466-1",
+          "u": "https://ubuntu.com/security/notices/USN-9466-1"
+        },
+        {
+          "t": "OpenSSL Vulnerabilities",
+          "u": "https://openssl-library.org/news/vulnerabilities/"
         }
       ],
       "bibliotecas": [
@@ -2844,7 +2900,9 @@
         "DLA-4875-1",
         "DSA-6550-1",
         "DLA-4914-1",
-        "USN-8949-1"
+        "USN-8949-1",
+        "USN-9314-1",
+        "DLA-4958-1"
       ],
       "cves": [],
       "fontes": {
@@ -3470,7 +3528,8 @@
         "USN-9151-1",
         "DSA-6661-1",
         "DLA-4888-1",
-        "DLA-4941-1"
+        "DLA-4941-1",
+        "USN-9222-1"
       ],
       "cves": [],
       "fontes": {
@@ -3805,6 +3864,83 @@
       ],
       "referencias": [],
       "como_verificar": "jupyterhub --version"
+    },
+    {
+      "id": "shibboleth-sp-ecp-2026-11",
+      "titulo": "Shibboleth SP / OpenSAML C++: sessões forjadas pelo endpoint ECP",
+      "tecnologia": "identidade",
+      "tipo": "pacote",
+      "situacao": "urgente",
+      "publicado_em": "2026-11-30",
+      "cves_de": [
+        "DSA-6670-1",
+        "DSA-6671-1"
+      ],
+      "cves": [],
+      "fontes": {
+        "deb12": [
+          "opensaml",
+          "shibboleth-sp"
+        ],
+        "deb13": [
+          "opensaml",
+          "shibboleth-sp"
+        ],
+        "u2004": [
+          "opensaml",
+          "shibboleth-sp"
+        ],
+        "u2204": [
+          "opensaml",
+          "shibboleth-sp"
+        ],
+        "u2404": [
+          "opensaml",
+          "shibboleth-sp"
+        ],
+        "u2604": [
+          "opensaml",
+          "shibboleth-sp"
+        ]
+      },
+      "resumo": "Falha crítica na biblioteca OpenSAML C++ usada pelo Shibboleth Service Provider: um atacante sem login forja asserções SAML pelo endpoint ECP (ativo por padrão) e abre sessão como qualquer usuário de qualquer IdP confiável, contornando o controle de acesso. Ainda sem CVE atribuído. O mesmo pacote corrige injeção de SQL no plugin de armazenamento ODBC.",
+      "afetadas": "OpenSAML C++ anterior a 3.3.2 e Shibboleth SP anterior a 3.6.1. Debian 13: opensaml 3.3.1-2+deb13u1 e shibboleth-sp 3.5.0+dfsg-2+deb13u2 corrigem. Debian 12 e Ubuntu ainda sem pacote corrigido: aplique a mitigação.",
+      "softwares": [
+        "Sistemas protegidos por login federado da CAFe (RNP) via mod_shib",
+        "Portais, bibliotecas digitais e sistemas acadêmicos com Apache + shibd"
+      ],
+      "mitigacao": [
+        "Atualizar libsaml/opensaml e shibboleth-sp e reiniciar shibd e o Apache; no início do shibd.log deve aparecer OpenSAML 3.3.2",
+        "Sem correção disponível: desativar ou bloquear o perfil ECP de entrada conforme a página de mitigação do projeto Shibboleth",
+        "Quem usa o plugin ODBC: atualizar ou migrar para outro StorageService"
+      ],
+      "referencias": [
+        {
+          "t": "Shibboleth SP Security Advisory 30/11/2026 (OpenSAML ECP)",
+          "u": "https://shibboleth.net/community/advisories/secadv_20261130.txt"
+        },
+        {
+          "t": "Shibboleth SP Security Advisory 30/11/2026 (ODBC)",
+          "u": "https://shibboleth.net/community/advisories/secadv_20261130a.txt"
+        },
+        {
+          "t": "Mitigações (wiki do Shibboleth)",
+          "u": "https://shibboleth.atlassian.net/wiki/x/JgDHXgE"
+        },
+        {
+          "t": "Debian DSA-6670-1",
+          "u": "https://security-tracker.debian.org/tracker/DSA-6670-1"
+        },
+        {
+          "t": "Debian DSA-6671-1",
+          "u": "https://security-tracker.debian.org/tracker/DSA-6671-1"
+        }
+      ],
+      "bibliotecas": [
+        "libsaml12",
+        "libsaml13",
+        "libapache2-mod-shib"
+      ]
     },
     {
       "id": "nvd-shibboleth",
