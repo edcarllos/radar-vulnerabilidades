@@ -1919,6 +1919,7 @@
       "situacao": "urgente",
       "publicado_em": "2026-11-25",
       "cves_de": [
+        "USN-9276-1",
         "USN-9196-1",
         "DSA-6566-1",
         "DLA-4849-1"
@@ -2840,6 +2841,7 @@
       "situacao": "urgente",
       "publicado_em": "2026-11-17",
       "cves_de": [
+        "USN-9469-1",
         "DSA-6611-1",
         "DLA-4875-1",
         "DSA-6550-1",
