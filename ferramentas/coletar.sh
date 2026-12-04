@@ -323,18 +323,24 @@ for v in kev:
 print("\n".join(out[:500]))
 PY
   n_ms=$(grep -c . "$mstmp/pend.txt" || true)
-  if [ "$n_ms" -gt 0 ]; then
-    base="https://api.msrc.microsoft.com/sug/v2.0/en-US/affectedProduct?%24filter=cveNumber%20eq%20%27"
-    teste=$(head -n1 "$mstmp/pend.txt")
-    cod=$(curl -s -m 30 -o /dev/null -w '%{http_code}' "$base$teste%27" || true)
-    if [ "$cod" = 200 ]; then
+  # Testa o guia sempre, mesmo sem CVE vencido: o "em dia" da página vem da data dos arquivos em msrc/, e sem esta
+  # marca a fonte aparecia "desatualizada" na semana em que todas as cópias ainda valiam (renovação de 7 em 7 dias).
+  base="https://api.msrc.microsoft.com/sug/v2.0/en-US/affectedProduct?%24filter=cveNumber%20eq%20%27"
+  teste=$(head -n1 "$mstmp/pend.txt")
+  [ -n "$teste" ] || teste=$(ls "$CACHE/msrc" 2>/dev/null | grep -m1 -E '^CVE-[0-9]{4}-[0-9]{4,7}\.json$' | sed 's/\.json$//' || true)
+  cod=$(curl -s -m 30 -o /dev/null -w '%{http_code}' "$base${teste:-CVE-2024-38063}%27" || true)
+  if [ "$cod" = 200 ]; then
+    date -u +'{"consultado": "%Y-%m-%dT%H:%M:%SZ"}' > "$CACHE/msrc/consulta.json"
+    if [ "$n_ms" -gt 0 ]; then
       echo "Microsoft: $n_ms CVEs a consultar."
       timeout 900 xargs -r -P6 -I{} sh -c 'c=$(curl -s -m 30 -o "$0/{}.json" -w "%{http_code}" "$1{}%27"); [ "$c" = 404 ] && echo {} >> "$0/404.txt"; [ "$c" = 200 ] || rm -f "$0/{}.json"' "$mstmp" "$base" < "$mstmp/pend.txt" || true
       python3 -I "$PROJ/ferramentas/msrc.py" compactar-pasta "$mstmp" "$CACHE/msrc" || echo "AVISO: falha ao compactar os dados da Microsoft."
     else
-      echo "AVISO: o guia de atualizações da Microsoft não respondeu agora (HTTP $cod); seguindo com o cache."
-      echo "Microsoft (Security Update Guide)" >> "$CACHE/falhas.txt"
+      echo "Microsoft: guia respondeu; nenhuma cópia vencida (renovação a cada 7 dias)."
     fi
+  else
+    echo "AVISO: o guia de atualizações da Microsoft não respondeu agora (HTTP $cod); seguindo com o cache."
+    echo "Microsoft (Security Update Guide)" >> "$CACHE/falhas.txt"
   fi
   # Páginas de histórico de atualizações: build dos KBs antigos, que o guia não informa. O mapa só cresce.
   for pg in windows-10-and-windows-server-2016-update-history-4acfbc84-a290-1b54-536a-1c0430e9f3fd \
