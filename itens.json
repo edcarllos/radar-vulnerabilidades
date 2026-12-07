@@ -3080,7 +3080,8 @@
         "DLA-4931-1",
         "DSA-6540-1",
         "DLA-4879-1",
-        "USN-8953-1"
+        "USN-8953-1",
+        "DLA-4970-1"
       ],
       "cves": [],
       "fontes": {
@@ -3133,6 +3134,10 @@
         {
           "t": "Ubuntu USN-8953-1",
           "u": "https://ubuntu.com/security/notices/USN-8953-1"
+        },
+        {
+          "t": "Debian DLA-4970-1",
+          "u": "https://security-tracker.debian.org/tracker/DLA-4970-1"
         }
       ]
     },
@@ -3346,6 +3351,57 @@
         {
           "t": "Debian DSA-6538-1",
           "u": "https://security-tracker.debian.org/tracker/DSA-6538-1"
+        }
+      ]
+    },
+    {
+      "id": "redis-2026-12",
+      "titulo": "Redis: falhas com execução de código (USN-9528-1)",
+      "tecnologia": "cache",
+      "tipo": "pacote",
+      "situacao": "urgente",
+      "publicado_em": "2026-12-07",
+      "cves_de": [
+        "USN-9528-1"
+      ],
+      "cves": [],
+      "fontes": {
+        "deb12": [
+          "redis"
+        ],
+        "deb13": [
+          "redis"
+        ],
+        "u2004": [
+          "redis"
+        ],
+        "u2204": [
+          "redis"
+        ],
+        "u2404": [
+          "redis"
+        ],
+        "u2604": [
+          "redis"
+        ]
+      },
+      "resumo": "Dez falhas no Redis (CVSS até 7,7), entre elas execução de código por comandos RESTORE, scripts Lua, HyperLogLog e comandos bloqueados reexecutados, além de negação de serviço por conexões sem autenticação. A correção saiu para Ubuntu 22.04, 24.04 e 26.04.",
+      "afetadas": "redis-server sem a correção da USN-9528-1. No Ubuntu 22.04 e 26.04 o pacote corrigido vem do Ubuntu Pro (ESM).",
+      "softwares": [
+        "Cache e sessões do Moodle",
+        "Nextcloud",
+        "GitLab (instalação própria)",
+        "Filas de aplicações"
+      ],
+      "mitigacao": [
+        "Após atualizar: systemctl restart redis-server",
+        "Exigir senha (requirepass) ou ACL e escutar só em localhost ou rede interna",
+        "Restringir RESTORE, EVAL e DEBUG para o usuário da aplicação via ACL"
+      ],
+      "referencias": [
+        {
+          "t": "Ubuntu USN-9528-1",
+          "u": "https://ubuntu.com/security/notices/USN-9528-1"
         }
       ]
     },
