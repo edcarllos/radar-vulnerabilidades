@@ -1,33 +1,25 @@
 {
- "gerado_em": "2026-12-09T21:41-03:00",
+ "gerado_em": "2026-12-11T00:07-03:00",
  "coleta": {
-  "id": "2026-12-09T21:41-03:00",
-  "data": "2026-12-09",
-  "kev_versao": "2026.12.09",
-  "itens_total": 88,
+  "id": "2026-12-11T00:07-03:00",
+  "data": "2026-12-11",
+  "kev_versao": "2026.12.10",
+  "itens_total": 89,
   "novos": [
-   "nvd-koha"
+   "nvd-dspace"
   ],
   "alterados": [
-   "haproxy-2026-11",
-   "exim4-dla-4940",
-   "libzstd-124851",
-   "expat-2026-11",
-   "krb5-2026-11",
+   "puppet-agent-115731",
    "postgresql-2026-11",
-   "openjdk-2026-11",
-   "mysql-mariadb-2026",
    "imagemagick-ghostscript-2026",
-   "email-dovecot-sogo-sympa",
-   "eduroam-vpn-2026",
-   "sistema-base-2026-11",
-   "nvd-grafana",
-   "nvd-jenkins",
-   "nvd-fortinet"
+   "python-tornado-pillow",
+   "nvd-samba",
+   "nvd-fortinet",
+   "nvd-zimbra",
+   "nvd-netscaler"
   ],
   "janela_nvd_dias": 90,
   "produtos_sem_cve": [
-   "nvd-dspace",
    "nvd-jupyterhub",
    "nvd-shibboleth",
    "nvd-apereo-cas",
@@ -39,231 +31,99 @@
   ],
   "cves_novos": [
    {
-    "item": "nvd-grafana",
-    "cve": "CVE-2026-88965",
-    "nota": 7.4,
+    "item": "nvd-fortinet",
+    "cve": "CVE-2026-142384",
+    "nota": 8.1,
     "kev": null
    },
    {
-    "item": "nvd-grafana",
-    "cve": "CVE-2026-111006",
-    "nota": 5.9,
-    "kev": null
-   },
-   {
-    "item": "nvd-grafana",
-    "cve": "CVE-2026-89048",
+    "item": "nvd-zimbra",
+    "cve": "CVE-2026-93632",
     "nota": 5.0,
     "kev": null
    },
    {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148490",
+    "item": "nvd-netscaler",
+    "cve": "CVE-2026-141110",
+    "nota": 9.4,
+    "kev": null
+   },
+   {
+    "item": "nvd-netscaler",
+    "cve": "CVE-2026-141122",
+    "nota": 9.4,
+    "kev": null
+   },
+   {
+    "item": "nvd-netscaler",
+    "cve": "CVE-2026-141123",
+    "nota": 9.4,
+    "kev": null
+   },
+   {
+    "item": "nvd-netscaler",
+    "cve": "CVE-2026-141111",
+    "nota": 9.3,
+    "kev": null
+   },
+   {
+    "item": "nvd-netscaler",
+    "cve": "CVE-2026-141112",
+    "nota": 9.3,
+    "kev": null
+   },
+   {
+    "item": "nvd-netscaler",
+    "cve": "CVE-2026-141113",
+    "nota": 9.3,
+    "kev": null
+   },
+   {
+    "item": "nvd-netscaler",
+    "cve": "CVE-2026-141120",
     "nota": 8.8,
     "kev": null
    },
    {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148500",
-    "nota": 6.3,
+    "item": "nvd-netscaler",
+    "cve": "CVE-2026-141115",
+    "nota": 8.7,
     "kev": null
    },
    {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148495",
-    "nota": 5.4,
+    "item": "nvd-netscaler",
+    "cve": "CVE-2026-141116",
+    "nota": 8.7,
     "kev": null
    },
    {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148507",
-    "nota": 5.4,
+    "item": "nvd-netscaler",
+    "cve": "CVE-2026-141117",
+    "nota": 8.7,
     "kev": null
    },
    {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148502",
-    "nota": 5.3,
+    "item": "nvd-netscaler",
+    "cve": "CVE-2026-141118",
+    "nota": 8.7,
     "kev": null
    },
    {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148491",
-    "nota": 4.3,
+    "item": "nvd-netscaler",
+    "cve": "CVE-2026-141121",
+    "nota": 8.7,
     "kev": null
    },
    {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148496",
-    "nota": 4.3,
-    "kev": null
-   },
-   {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148498",
-    "nota": 4.3,
-    "kev": null
-   },
-   {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148499",
-    "nota": 4.3,
-    "kev": null
-   },
-   {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148501",
-    "nota": 4.3,
-    "kev": null
-   },
-   {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148504",
-    "nota": 4.3,
-    "kev": null
-   },
-   {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148505",
-    "nota": 4.3,
-    "kev": null
-   },
-   {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148506",
-    "nota": 4.3,
-    "kev": null
-   },
-   {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148503",
-    "nota": 4.2,
-    "kev": null
-   },
-   {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148492",
-    "nota": 3.1,
-    "kev": null
-   },
-   {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148493",
-    "nota": 3.1,
-    "kev": null
-   },
-   {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148494",
-    "nota": 3.1,
-    "kev": null
-   },
-   {
-    "item": "nvd-jenkins",
-    "cve": "CVE-2026-148497",
-    "nota": null,
-    "kev": null
-   },
-   {
-    "item": "nvd-fortinet",
-    "cve": "CVE-2026-142383",
-    "nota": 9.8,
-    "kev": null
-   },
-   {
-    "item": "nvd-fortinet",
-    "cve": "CVE-2026-147577",
-    "nota": 9.8,
-    "kev": null
-   },
-   {
-    "item": "nvd-fortinet",
-    "cve": "CVE-2026-149137",
-    "nota": 9.8,
-    "kev": null
-   },
-   {
-    "item": "nvd-fortinet",
-    "cve": "CVE-2026-149136",
-    "nota": 9.1,
-    "kev": null
-   },
-   {
-    "item": "nvd-fortinet",
-    "cve": "CVE-2026-149138",
-    "nota": 9.1,
-    "kev": null
-   },
-   {
-    "item": "nvd-fortinet",
-    "cve": "CVE-2026-142388",
-    "nota": 8.8,
-    "kev": null
-   },
-   {
-    "item": "nvd-fortinet",
-    "cve": "CVE-2026-142386",
+    "item": "nvd-netscaler",
+    "cve": "CVE-2026-141119",
     "nota": 8.3,
     "kev": null
    },
    {
-    "item": "nvd-fortinet",
-    "cve": "CVE-2026-149135",
-    "nota": 8.2,
-    "kev": null
-   },
-   {
-    "item": "nvd-fortinet",
-    "cve": "CVE-2026-142385",
-    "nota": 7.5,
-    "kev": null
-   },
-   {
-    "item": "nvd-fortinet",
-    "cve": "CVE-2026-149133",
-    "nota": 7.5,
-    "kev": null
-   },
-   {
-    "item": "nvd-fortinet",
-    "cve": "CVE-2026-149134",
-    "nota": 7.5,
-    "kev": null
-   },
-   {
-    "item": "nvd-fortinet",
-    "cve": "CVE-2026-142392",
-    "nota": 6.5,
-    "kev": null
-   },
-   {
-    "item": "nvd-fortinet",
-    "cve": "CVE-2026-142391",
-    "nota": 5.4,
-    "kev": null
-   },
-   {
-    "item": "nvd-fortinet",
-    "cve": "CVE-2026-142387",
-    "nota": 5.3,
-    "kev": null
-   },
-   {
-    "item": "nvd-fortinet",
-    "cve": "CVE-2026-144390",
-    "nota": 5.3,
-    "kev": null
-   },
-   {
-    "item": "nvd-fortinet",
-    "cve": "CVE-2026-142389",
-    "nota": 4.8,
-    "kev": null
-   },
-   {
-    "item": "nvd-fortinet",
-    "cve": "CVE-2026-142390",
-    "nota": 2.3,
+    "item": "nvd-netscaler",
+    "cve": "CVE-2026-141114",
+    "nota": 7.7,
     "kev": null
    }
   ],
@@ -271,43 +131,43 @@
    "deb12": {
     "rel": "deb12",
     "codinome": "bookworm",
-    "data": "2026-12-09",
-    "pacotes_com_cve": 3381,
-    "confirmados": 3946,
+    "data": "2026-12-11",
+    "pacotes_com_cve": 3386,
+    "confirmados": 3884,
     "sem_distincao": 0,
     "adiados": 5283,
-    "em_triagem": 131,
-    "cves_abertos": 9258,
+    "em_triagem": 132,
+    "cves_abertos": 9197,
     "cves_kev_abertos": 26,
     "kernels": [],
     "arquivo": "indices/idx-deb12.txt",
-    "bytes": 3689486
+    "bytes": 3693718
    },
    "deb13": {
     "rel": "deb13",
     "codinome": "trixie",
-    "data": "2026-12-09",
-    "pacotes_com_cve": 3397,
-    "confirmados": 2430,
+    "data": "2026-12-11",
+    "pacotes_com_cve": 3403,
+    "confirmados": 2397,
     "sem_distincao": 0,
-    "adiados": 4546,
-    "em_triagem": 136,
-    "cves_abertos": 7099,
+    "adiados": 4558,
+    "em_triagem": 137,
+    "cves_abertos": 7079,
     "cves_kev_abertos": 9,
     "kernels": [],
     "arquivo": "indices/idx-deb13.txt",
-    "bytes": 3866844
+    "bytes": 3871308
    },
    "u2004": {
     "rel": "u2004",
     "codinome": "focal",
-    "data": "2026-12-09",
-    "pacotes_com_cve": 1102,
+    "data": "2026-12-11",
+    "pacotes_com_cve": 1126,
     "confirmados": 0,
     "sem_distincao": 0,
-    "adiados": 2068,
-    "em_triagem": 5268,
-    "cves_abertos": 7335,
+    "adiados": 2067,
+    "em_triagem": 5252,
+    "cves_abertos": 7318,
     "cves_kev_abertos": 3,
     "kernels": [
      "linux",
@@ -362,18 +222,18 @@
      "linux-xilinx-zynqmp"
     ],
     "arquivo": "indices/idx-u2004.txt",
-    "bytes": 3544929
+    "bytes": 3549807
    },
    "u2204": {
     "rel": "u2204",
     "codinome": "jammy",
-    "data": "2026-12-09",
-    "pacotes_com_cve": 2804,
-    "confirmados": 2614,
+    "data": "2026-12-11",
+    "pacotes_com_cve": 2845,
+    "confirmados": 2694,
     "sem_distincao": 0,
-    "adiados": 2276,
-    "em_triagem": 12470,
-    "cves_abertos": 15975,
+    "adiados": 2394,
+    "em_triagem": 12506,
+    "cves_abertos": 16091,
     "cves_kev_abertos": 50,
     "kernels": [
      "linux",
@@ -436,18 +296,18 @@
      "linux-xilinx-zynqmp"
     ],
     "arquivo": "indices/idx-u2204.txt",
-    "bytes": 5855976
+    "bytes": 5878803
    },
    "u2404": {
     "rel": "u2404",
     "codinome": "noble",
-    "data": "2026-12-09",
-    "pacotes_com_cve": 2666,
-    "confirmados": 1342,
+    "data": "2026-12-11",
+    "pacotes_com_cve": 2703,
+    "confirmados": 1309,
     "sem_distincao": 0,
-    "adiados": 1931,
-    "em_triagem": 12178,
-    "cves_abertos": 15139,
+    "adiados": 2048,
+    "em_triagem": 12212,
+    "cves_abertos": 15256,
     "cves_kev_abertos": 48,
     "kernels": [
      "linux",
@@ -504,18 +364,18 @@
      "linux-xilinx"
     ],
     "arquivo": "indices/idx-u2404.txt",
-    "bytes": 5103978
+    "bytes": 5220718
    },
    "u2604": {
     "rel": "u2604",
     "codinome": "resolute",
-    "data": "2026-12-09",
-    "pacotes_com_cve": 2505,
-    "confirmados": 1049,
+    "data": "2026-12-11",
+    "pacotes_com_cve": 2532,
+    "confirmados": 1010,
     "sem_distincao": 0,
-    "adiados": 643,
-    "em_triagem": 10545,
-    "cves_abertos": 11939,
+    "adiados": 642,
+    "em_triagem": 10581,
+    "cves_abertos": 11934,
     "cves_kev_abertos": 6,
     "kernels": [
      "linux",
@@ -535,10 +395,37 @@
      "linux-vmware"
     ],
     "arquivo": "indices/idx-u2604.txt",
-    "bytes": 2523166
+    "bytes": 2671753
    }
   },
   "candidatos": [
+   {
+    "fonte": "CISA KEV",
+    "data": "2026-12-10",
+    "cves": [
+     "CVE-2026-136858"
+    ],
+    "titulo": "JetBrains TeamCity: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+   },
+   {
+    "fonte": "CISA KEV",
+    "data": "2026-12-10",
+    "cves": [
+     "CVE-2026-0342"
+    ],
+    "titulo": "Palo Alto Networks PAN-OS: Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+   },
+   {
+    "fonte": "CISA KEV",
+    "data": "2026-12-10",
+    "cves": [
+     "CVE-2026-105519"
+    ],
+    "titulo": "Microsoft Windows: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+   },
    {
     "fonte": "CISA KEV",
     "data": "2026-12-09",
@@ -682,33 +569,6 @@
     "url": "https://plataforma.rnp.br/arquivos/documents/CAIS-Alerta%2026_11_2026_%20Vulnerabilidade%20cr%C3%ADtica%20CVE-2026-125350%20no%20Google%20Chrome.txt?VersionId=TWnrqAzDFYdj5ubPP_6fvg0CffNd1E92"
    },
    {
-    "fonte": "CISA KEV",
-    "data": "2026-11-25",
-    "cves": [
-     "CVE-2025-41450"
-    ],
-    "titulo": "Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-   },
-   {
-    "fonte": "CISA KEV",
-    "data": "2026-11-25",
-    "cves": [
-     "CVE-2023-25914"
-    ],
-    "titulo": "Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-   },
-   {
-    "fonte": "CISA KEV",
-    "data": "2026-11-25",
-    "cves": [
-     "CVE-2023-25915"
-    ],
-    "titulo": "Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-   },
-   {
     "fonte": "CAIS/RNP",
     "data": "2026-10-29",
     "cves": [
@@ -725,24 +585,6 @@
     ],
     "titulo": "Vulnerabilidade CVE-2026-96951 no Windows Shell permite desvio de mecanismo de proteção",
     "url": "https://plataforma.rnp.br/arquivos/documents/CAIS-Alerta%2029-10-2026-%20Vulnerabilidade%20CVE-2026-96951%20no%20Windows%20Shell%20permite%20desvio%20de%20mecanismo%20de%20protecao.txt?VersionId=LbMX3oB7a4LfCbyTKtDWzK.JlCf9jiTF"
-   },
-   {
-    "fonte": "CTIR Gov",
-    "data": "2026-10-26",
-    "cves": [
-     "CVE-2026-96951"
-    ],
-    "titulo": "ALERTA 95/2026: Vulnerabilidade crítica no Windows",
-    "url": "https://www.gov.br/gsi/pt-br/assuntos/ctir/alertas/2026/alerta-95-2026"
-   },
-   {
-    "fonte": "CTIR Gov",
-    "data": "2026-10-26",
-    "cves": [
-     "CVE-2026-76504"
-    ],
-    "titulo": "ALERTA 99/2026: Vulnerabilidade crítica no Catalyst SD-WAN Manager - Cisco",
-    "url": "https://www.gov.br/gsi/pt-br/assuntos/ctir/alertas/2026/alerta-99-2026"
    }
   ],
   "alertas_nacionais": 57,
@@ -785,7 +627,6 @@
    "nvd-mikrotik": 10,
    "nvd-unifi-aruba": 12,
    "nvd-cftv": 1,
-   "nvd-hikvision": 1,
    "nvd-fortinet": 15,
    "nvd-veeam": 14,
    "nvd-zimbra": 27,
@@ -796,67 +637,67 @@
    {
     "fonte": "CISA KEV",
     "estado": "em dia",
-    "copia": "2026-12-09T21:19-03:00"
+    "copia": "2026-12-10T23:51-03:00"
    },
    {
     "fonte": "Debian Security Tracker",
     "estado": "em dia",
-    "copia": "2026-12-09T21:19-03:00"
+    "copia": "2026-12-10T23:51-03:00"
    },
    {
     "fonte": "Avisos DSA/DLA",
     "estado": "em dia",
-    "copia": "2026-12-09T21:19-03:00"
+    "copia": "2026-12-10T23:51-03:00"
    },
    {
     "fonte": "Ubuntu OVAL",
     "estado": "em dia",
-    "copia": "2026-12-09T21:19-03:00"
+    "copia": "2026-12-10T23:51-03:00"
    },
    {
     "fonte": "Ubuntu CVE Tracker",
     "estado": "em dia",
-    "copia": "2026-12-09T21:20-03:00"
+    "copia": "2026-12-10T23:52-03:00"
    },
    {
     "fonte": "Avisos USN",
     "estado": "em dia",
-    "copia": "2026-12-09T21:21-03:00"
+    "copia": "2026-12-10T23:53-03:00"
    },
    {
     "fonte": "FIRST EPSS",
     "estado": "em dia",
-    "copia": "2026-12-09T21:19-03:00"
+    "copia": "2026-12-10T23:51-03:00"
    },
    {
     "fonte": "CAIS/RNP",
     "estado": "em dia",
-    "copia": "2026-12-09T21:20-03:00"
+    "copia": "2026-12-10T23:52-03:00"
    },
    {
     "fonte": "CTIR Gov",
     "estado": "em dia",
-    "copia": "2026-12-09T21:20-03:00"
+    "copia": "2026-12-10T23:52-03:00"
    },
    {
     "fonte": "TrueNAS (avisos)",
     "estado": "em dia",
-    "copia": "2026-12-09T21:20-03:00"
+    "copia": "2026-12-10T23:53-03:00"
    },
    {
     "fonte": "Red Hat (dados de segurança)",
     "estado": "em dia",
-    "copia": "2026-12-09T21:40-03:00"
+    "copia": "2026-12-11T00:06-03:00"
    },
    {
     "fonte": "Microsoft (Security Update Guide)",
     "estado": "em dia",
-    "copia": "2026-12-09T21:40-03:00"
+    "copia": "2026-12-11T00:06-03:00"
    },
    {
     "fonte": "NVD (produtos)",
     "estado": "em dia",
-    "copia": "2026-12-09T21:22-03:00"
+    "copia": "2026-12-10T23:54-03:00"
    }
   ],
   "fontes": [
@@ -1685,6 +1526,33 @@
  "candidatos": [
   {
    "fonte": "CISA KEV",
+   "data": "2026-12-10",
+   "cves": [
+    "CVE-2026-136858"
+   ],
+   "titulo": "JetBrains TeamCity: JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "fonte": "CISA KEV",
+   "data": "2026-12-10",
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "titulo": "Palo Alto Networks PAN-OS: Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "fonte": "CISA KEV",
+   "data": "2026-12-10",
+   "cves": [
+    "CVE-2026-105519"
+   ],
+   "titulo": "Microsoft Windows: Microsoft Windows Improper Resolution of Path Equivalence Vulnerability",
+   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "fonte": "CISA KEV",
    "data": "2026-12-09",
    "cves": [
     "CVE-2026-23871"
@@ -1826,33 +1694,6 @@
    "url": "https://plataforma.rnp.br/arquivos/documents/CAIS-Alerta%2026_11_2026_%20Vulnerabilidade%20cr%C3%ADtica%20CVE-2026-125350%20no%20Google%20Chrome.txt?VersionId=TWnrqAzDFYdj5ubPP_6fvg0CffNd1E92"
   },
   {
-   "fonte": "CISA KEV",
-   "data": "2026-11-25",
-   "cves": [
-    "CVE-2025-41450"
-   ],
-   "titulo": "Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Improper Authentication Vulnerability",
-   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-  },
-  {
-   "fonte": "CISA KEV",
-   "data": "2026-11-25",
-   "cves": [
-    "CVE-2023-25914"
-   ],
-   "titulo": "Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Path Traversal Vulnerability",
-   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-  },
-  {
-   "fonte": "CISA KEV",
-   "data": "2026-11-25",
-   "cves": [
-    "CVE-2023-25915"
-   ],
-   "titulo": "Danfoss AK-SM 800A Series: Danfoss AK-SM 800A Series Improper Input Validation Vulnerability",
-   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-  },
-  {
    "fonte": "CAIS/RNP",
    "data": "2026-10-29",
    "cves": [
@@ -1869,24 +1710,6 @@
    ],
    "titulo": "Vulnerabilidade CVE-2026-96951 no Windows Shell permite desvio de mecanismo de proteção",
    "url": "https://plataforma.rnp.br/arquivos/documents/CAIS-Alerta%2029-10-2026-%20Vulnerabilidade%20CVE-2026-96951%20no%20Windows%20Shell%20permite%20desvio%20de%20mecanismo%20de%20protecao.txt?VersionId=LbMX3oB7a4LfCbyTKtDWzK.JlCf9jiTF"
-  },
-  {
-   "fonte": "CTIR Gov",
-   "data": "2026-10-26",
-   "cves": [
-    "CVE-2026-96951"
-   ],
-   "titulo": "ALERTA 95/2026: Vulnerabilidade crítica no Windows",
-   "url": "https://www.gov.br/gsi/pt-br/assuntos/ctir/alertas/2026/alerta-95-2026"
-  },
-  {
-   "fonte": "CTIR Gov",
-   "data": "2026-10-26",
-   "cves": [
-    "CVE-2026-76504"
-   ],
-   "titulo": "ALERTA 99/2026: Vulnerabilidade crítica no Catalyst SD-WAN Manager - Cisco",
-   "url": "https://www.gov.br/gsi/pt-br/assuntos/ctir/alertas/2026/alerta-99-2026"
   }
  ],
  "alertas_ctir": [
@@ -2897,6 +2720,14 @@
  ],
  "avisos_truenas": [
   {
+   "titulo": "Samba Security Release of December 2026 (CVE-2026-120972, -126983, -120378, -110538)",
+   "data": "2026-12-10",
+   "url": "https://www.truenas.com/docs/scale/25.04/scale/impact-statements/samba-2026-december-security-release/",
+   "cves": [
+    "CVE-2026-120972"
+   ]
+  },
+  {
    "titulo": "nginx HTTP/2 Remote Code Execution — nginx2root (CVE-2026-123007, CVE-2026-123633)",
    "data": "2026-12-02",
    "url": "https://www.truenas.com/docs/scale/25.04/scale/impact-statements/cve-2026-123007-nginx2root/",
@@ -3038,12 +2869,6 @@
    "data": "2022-09-20",
    "url": "https://www.truenas.com/docs/scale/25.04/articles/2022-09-20-security-report-scale-22.02.4/",
    "cves": []
-  },
-  {
-   "titulo": "Security Report for TrueNAS 13.0-U2",
-   "data": "2022-08-18",
-   "url": "https://www.truenas.com/docs/scale/25.04/articles/2022-08-18-security-report-13-0-u2/",
-   "cves": []
   }
  ],
  "itens": [
@@ -3076,7 +2901,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.55343,
-    "epss_percentil": 0.99063,
+    "epss_percentil": 0.99065,
     "epss_cve": "CVE-2026-136716"
    },
    "resumo": "Bypass de acesso no instalador (install.php) permite reinstalar ou assumir o site. Substitui as versões corrigidas do SA-CORE-2026-017 (CVE-2026-132165, RCE explorada desde 19/11).",
@@ -3405,7 +3230,7 @@
     "prioridade_ubuntu": "high",
     "rotulo": null,
     "epss": 0.23562,
-    "epss_percentil": 0.97881,
+    "epss_percentil": 0.97884,
     "epss_cve": "CVE-2026-46300"
    },
    "resumo": "Falha lógica no caminho XFRM ESP-in-TCP (skb_try_coalesce) permite que usuário local vire root ou escape de contêiner.",
@@ -3707,7 +3532,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.57072,
-    "epss_percentil": 0.99098,
+    "epss_percentil": 0.991,
     "epss_cve": "CVE-2026-119977"
    },
    "resumo": "Caminhos de staging previsíveis e acessíveis pela web durante a atualização completa do core permitem que um atacante sem login execute código nessa janela.",
@@ -4134,7 +3959,7 @@
     "prioridade_ubuntu": "high",
     "rotulo": null,
     "epss": 0.12579,
-    "epss_percentil": 0.96395,
+    "epss_percentil": 0.96401,
     "epss_cve": "CVE-2026-115731"
    },
    "resumo": "Desserialização de dados não confiáveis no Puppet. O KEV cita o Puppet Enterprise; Debian corrigiu o puppet-agent.",
@@ -4206,8 +4031,8 @@
        "CVE-2026-115731"
       ],
       "sem_impacto": [],
-      "em_triagem": 1,
-      "estado": "em_triagem"
+      "em_triagem": 0,
+      "estado": "sem_correcao"
      }
     ],
     "u2204": [
@@ -4218,8 +4043,8 @@
        "CVE-2026-115731"
       ],
       "sem_impacto": [],
-      "em_triagem": 1,
-      "estado": "em_triagem"
+      "em_triagem": 0,
+      "estado": "sem_correcao"
      }
     ],
     "u2404": [
@@ -4253,9 +4078,9 @@
      "u": "https://ubuntu.com/security/CVE-2026-115731"
     }
    ],
-   "revisao": "aa1117ea2a33",
+   "revisao": "5e505ddf7517",
    "coletado_em": "2026-11-25",
-   "atualizado_em": "2026-11-25"
+   "atualizado_em": "2026-12-11"
   },
   {
    "id": "apache-axis-90436",
@@ -4453,7 +4278,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.068,
-    "epss_percentil": 0.94233,
+    "epss_percentil": 0.94244,
     "epss_cve": "CVE-2026-125350"
    },
    "resumo": "Página web maliciosa executa código dentro do sandbox do navegador. Chrome e Edge também afetados.",
@@ -4602,7 +4427,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.43693,
-    "epss_percentil": 0.98788,
+    "epss_percentil": 0.9879,
     "epss_cve": "CVE-2026-116779"
    },
    "resumo": "Um par SIP cuja MESSAGE é aceita consegue executar comandos da API do FreeSWITCH, inclusive comandos do sistema, com os privilégios do daemon.",
@@ -4688,7 +4513,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.37584,
-    "epss_percentil": 0.98589,
+    "epss_percentil": 0.98591,
     "epss_cve": "CVE-2026-90817"
    },
    "resumo": "Manipulação de rotas a partir de um questionário público e da importação de dados executa código no servidor REDCap.",
@@ -4765,7 +4590,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.0493,
-    "epss_percentil": 0.92448,
+    "epss_percentil": 0.92463,
     "epss_cve": "CVE-2026-123890"
    },
    "resumo": "Bypass de autenticação no VMware Directory Service do vCenter, que controla toda a virtualização.",
@@ -4840,7 +4665,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.00901,
-    "epss_percentil": 0.61215,
+    "epss_percentil": 0.61242,
     "epss_cve": "CVE-2026-41709"
    },
    "resumo": "Registro insuficiente: um administrador malicioso realiza operações sem deixar log. Nota baixa, mas explorada em conjunto com outras falhas.",
@@ -4915,7 +4740,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.33324,
-    "epss_percentil": 0.98429,
+    "epss_percentil": 0.98432,
     "epss_cve": "CVE-2026-133469"
    },
    "resumo": "Cookie authenticationToken forjado faz a API REST autenticar como o dono do primeiro token válido.",
@@ -4990,7 +4815,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.0309,
-    "epss_percentil": 0.88258,
+    "epss_percentil": 0.88278,
     "epss_cve": "CVE-2024-10441"
    },
    "resumo": "Falha no daemon de plugins do sistema permite execução remota de código.",
@@ -5069,7 +4894,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.07772,
-    "epss_percentil": 0.9486,
+    "epss_percentil": 0.94868,
     "epss_cve": "CVE-2026-118527"
    },
    "resumo": "Nomes de arquivo previsíveis permitem upload controlado pelo atacante; outra falha leva a root (explorada em outubro).",
@@ -5145,7 +4970,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.08981,
-    "epss_percentil": 0.95446,
+    "epss_percentil": 0.95454,
     "epss_cve": "CVE-2026-76418"
    },
    "resumo": "Requisição forjada na VPN SSL de acesso remoto reinicia o equipamento quando há autenticação secundária configurada.",
@@ -5243,7 +5068,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.0804,
-    "epss_percentil": 0.94989,
+    "epss_percentil": 0.94998,
     "epss_cve": "CVE-2026-19868"
    },
    "resumo": "Usuário com credencial de outro método de autenticação contorna o SAML e o MFA imposto por ele.",
@@ -5405,7 +5230,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.03269,
-    "epss_percentil": 0.88913,
+    "epss_percentil": 0.88932,
     "epss_cve": "CVE-2026-123039"
    },
    "resumo": "O daemon DynamicCLI roda como root e aceita conexões em socket gravável por todos.",
@@ -5488,7 +5313,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.24894,
-    "epss_percentil": 0.97983,
+    "epss_percentil": 0.97987,
     "epss_cve": "CVE-2026-124194"
    },
    "resumo": "A interface não avisa sobre ações inseguras, permitindo falsificação pela rede.",
@@ -5579,7 +5404,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.12422,
-    "epss_percentil": 0.96364,
+    "epss_percentil": 0.96371,
     "epss_cve": "CVE-2026-133323"
    },
    "resumo": "Upload irrestrito, injeção de comando, injeção XML e autenticação fraca no MiCollab.",
@@ -5656,7 +5481,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.02697,
-    "epss_percentil": 0.86556,
+    "epss_percentil": 0.86578,
     "epss_cve": "CVE-2026-76466"
    },
    "resumo": "Cookies persistentes e validação insuficiente de certificados de cluster permitem executar comandos como root.",
@@ -5732,7 +5557,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.01014,
-    "epss_percentil": 0.64685,
+    "epss_percentil": 0.64725,
     "epss_cve": "CVE-2026-123218"
    },
    "resumo": "Usuário autenticado forja mensagem e obtém privilégio de administrador.",
@@ -5807,7 +5632,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.2014,
-    "epss_percentil": 0.97553,
+    "epss_percentil": 0.97558,
     "epss_cve": "CVE-2026-102895"
    },
    "resumo": "Requisições que parecem vir de 127.0.0.1 são tratadas como administrador.",
@@ -5882,8 +5707,8 @@
     "total_cves": 1,
     "prioridade_ubuntu": null,
     "rotulo": null,
-    "epss": 0.62874,
-    "epss_percentil": 0.99225,
+    "epss": 0.78206,
+    "epss_percentil": 0.9959,
     "epss_cve": "CVE-2026-133968"
    },
    "resumo": "Parâmetro image do endpoint PUT /datastore/image permite gravar fora do diretório e executar código.",
@@ -6036,7 +5861,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.51769,
-    "epss_percentil": 0.98986,
+    "epss_percentil": 0.98988,
     "epss_cve": "CVE-2026-129448"
    },
    "resumo": "O endpoint XML-RPC desserializa dados antes de autenticar.",
@@ -6120,7 +5945,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.01102,
-    "epss_percentil": 0.67107,
+    "epss_percentil": 0.67149,
     "epss_cve": "CVE-2025-42884"
    },
    "resumo": "Atacante sem login injeta propriedades JNDI ou URL de lookup.",
@@ -6195,7 +6020,7 @@
     "prioridade_ubuntu": "high",
     "rotulo": null,
     "epss": 0.89631,
-    "epss_percentil": 0.9979,
+    "epss_percentil": 0.99791,
     "epss_cve": "CVE-2026-123158"
    },
    "resumo": "sshd compilado com musl e sem PAM aceita qualquer senha de 256 a 1024 caracteres em certas contas.",
@@ -6607,7 +6432,7 @@
     "prioridade_ubuntu": "critical",
     "rotulo": null,
     "epss": 0.04822,
-    "epss_percentil": 0.92301,
+    "epss_percentil": 0.92317,
     "epss_cve": "CVE-2026-99362"
    },
    "resumo": "No servidor NFS do kernel (nfsd), um cliente NFSv4.1 que negocia um limite mínimo de resposta em cache faz a resposta de SEQUENCE ser copiada para além do slot da sessão: escrita fora dos limites no heap do kernel com bytes em boa parte escolhidos pelo cliente (Ubuntu: Critical, CVSS 9.3). Só afeta máquinas que exportam NFS; clientes NFS e servidores sem nfsd não são atingidos.",
@@ -6806,7 +6631,7 @@
     "prioridade_ubuntu": "high",
     "rotulo": null,
     "epss": 0.01173,
-    "epss_percentil": 0.68844,
+    "epss_percentil": 0.68887,
     "epss_cve": "CVE-2026-109518"
    },
    "resumo": "Atacante no caminho de rede (espelho ou proxy malicioso) explora o mecanismo de novas tentativas do APT.",
@@ -7388,7 +7213,7 @@
     "prioridade_ubuntu": "high",
     "rotulo": null,
     "epss": 0.28224,
-    "epss_percentil": 0.98178,
+    "epss_percentil": 0.98181,
     "epss_cve": "CVE-2026-119618"
    },
    "resumo": "Falhas no Apache httpd, uma de prioridade alta (CVSS 8.1).",
@@ -7632,7 +7457,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.00727,
-    "epss_percentil": 0.55773,
+    "epss_percentil": 0.55775,
     "epss_cve": "CVE-2026-110353"
    },
    "resumo": "Três falhas no HAProxy (CVSS até 7.5).",
@@ -7842,7 +7667,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.00481,
-    "epss_percentil": 0.43252,
+    "epss_percentil": 0.43185,
     "epss_cve": "CVE-2026-137702"
    },
    "resumo": "Tráfego SMTP malicioso dispara escrita fora dos limites no heap em código de expansão que roda como root (CVE-2026-137702, CVSS 8.1; ataque de alta complexidade); o Debian indica possível execução de código. É a falha do aviso upstream EXIM-Security-2026-11-19.1, corrigida no Exim 4.100.2.",
@@ -7996,7 +7821,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.00268,
-    "epss_percentil": 0.20051,
+    "epss_percentil": 0.19966,
     "epss_cve": "CVE-2026-94054"
    },
    "resumo": "Travessia de diretório pelo nome de fila (CVE-2026-66140, CVSS 8.4) e .forward com pipe (CVE-2026-66141) permitem escalada local de privilégio; com Proxy-Protocol e proxy controlado pelo atacante há escrita fora dos limites (CVE-2026-94054) e leitura de memória não inicializada (CVE-2026-94056); SMTP smuggling após rejeição no DATA (CVE-2026-94057).",
@@ -8299,7 +8124,7 @@
     "prioridade_ubuntu": "high",
     "rotulo": null,
     "epss": 0.01274,
-    "epss_percentil": 0.71169,
+    "epss_percentil": 0.71213,
     "epss_cve": "CVE-2025-31133"
    },
    "resumo": "Falhas no runc permitem que um contêiner malicioso escape para o host.",
@@ -8532,7 +8357,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.00658,
-    "epss_percentil": 0.53097,
+    "epss_percentil": 0.53078,
     "epss_cve": "CVE-2026-124851"
    },
    "resumo": "Falha na biblioteca zstd (Ubuntu: prioridade média).",
@@ -8949,7 +8774,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.01527,
-    "epss_percentil": 0.75812,
+    "epss_percentil": 0.75852,
     "epss_cve": "CVE-2025-59375"
    },
    "resumo": "Falhas no Expat (CVSS até 8.2) afetam todo programa que lê XML com a biblioteca do sistema.",
@@ -9333,7 +9158,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.00269,
-    "epss_percentil": 0.2014,
+    "epss_percentil": 0.20056,
     "epss_cve": "CVE-2026-103111"
    },
    "resumo": "Falhas no PCRE2 (CVSS até 8.2).",
@@ -9567,7 +9392,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.00746,
-    "epss_percentil": 0.5644,
+    "epss_percentil": 0.56445,
     "epss_cve": "CVE-2026-59843"
    },
    "resumo": "Falhas na libssh (CVSS até 6.5). Não afeta o OpenSSH.",
@@ -10052,7 +9877,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.0153,
-    "epss_percentil": 0.75855,
+    "epss_percentil": 0.75896,
     "epss_cve": "CVE-2026-112314"
    },
    "resumo": "Várias falhas no MIT Kerberos (CVSS até 7.5).",
@@ -10290,7 +10115,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.18315,
-    "epss_percentil": 0.97333,
+    "epss_percentil": 0.97337,
     "epss_cve": "CVE-2026-50229"
    },
    "resumo": "Dezenas de falhas no Tomcat (CVSS até 10.0 no Ubuntu).",
@@ -10618,7 +10443,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.01225,
-    "epss_percentil": 0.70082,
+    "epss_percentil": 0.70125,
     "epss_cve": "CVE-2026-15337"
    },
    "resumo": "Falhas no Django empacotado pela distro. Aplicações em virtualenv precisam de pip install -U django.",
@@ -10862,7 +10687,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.00736,
-    "epss_percentil": 0.56099,
+    "epss_percentil": 0.56102,
     "epss_cve": "CVE-2026-116331"
    },
    "resumo": "Falhas no PostgreSQL (CVSS até 8.8).",
@@ -10993,14 +10818,12 @@
      {
       "pacote": "postgresql-14",
       "cves_avaliados": 47,
-      "abertos": [
-       "CVE-2026-116325"
-      ],
+      "abertos": [],
       "sem_impacto": [],
-      "em_triagem": 1,
+      "em_triagem": 0,
       "versao": "14.25-0ubuntu0.22.04.2",
       "ubuntu_pro": false,
-      "estado": "parcial",
+      "estado": "corrigido",
       "aviso": "USN-9533-1"
      }
     ],
@@ -11008,14 +10831,12 @@
      {
       "pacote": "postgresql-16",
       "cves_avaliados": 47,
-      "abertos": [
-       "CVE-2026-116325"
-      ],
+      "abertos": [],
       "sem_impacto": [],
-      "em_triagem": 1,
+      "em_triagem": 0,
       "versao": "16.16-0ubuntu0.24.04.1",
       "ubuntu_pro": false,
-      "estado": "parcial",
+      "estado": "corrigido",
       "aviso": "USN-9533-1"
      }
     ],
@@ -11023,14 +10844,12 @@
      {
       "pacote": "postgresql-18",
       "cves_avaliados": 47,
-      "abertos": [
-       "CVE-2026-116325"
-      ],
+      "abertos": [],
       "sem_impacto": [],
-      "em_triagem": 1,
+      "em_triagem": 0,
       "versao": "18.7-0ubuntu0.26.04.1",
       "ubuntu_pro": false,
-      "estado": "parcial",
+      "estado": "corrigido",
       "aviso": "USN-9533-1"
      }
     ],
@@ -11068,13 +10887,21 @@
        "CVE-2026-116320",
        "CVE-2026-116321",
        "CVE-2026-116323",
-       "CVE-2026-116325",
-       "CVE-2026-116326",
        "CVE-2026-116327",
        "CVE-2026-116330",
+       "CVE-2026-116333",
+       "CVE-2026-120146",
+       "CVE-2026-120152",
+       "CVE-2026-120153",
+       "CVE-2026-120154",
+       "CVE-2026-16237",
+       "CVE-2026-16240"
+      ],
+      "sem_impacto": [
+       "CVE-2026-116325",
+       "CVE-2026-116326",
        "CVE-2026-116331",
        "CVE-2026-116332",
-       "CVE-2026-116333",
        "CVE-2026-116335",
        "CVE-2026-116336",
        "CVE-2026-120139",
@@ -11082,20 +10909,13 @@
        "CVE-2026-120142",
        "CVE-2026-120143",
        "CVE-2026-120145",
-       "CVE-2026-120146",
        "CVE-2026-120147",
        "CVE-2026-120149",
        "CVE-2026-120150",
        "CVE-2026-120151",
-       "CVE-2026-120152",
-       "CVE-2026-120153",
-       "CVE-2026-120154",
-       "CVE-2026-16237",
-       "CVE-2026-16240",
        "CVE-2026-18447",
        "CVE-2026-6467"
       ],
-      "sem_impacto": [],
       "em_triagem": 0,
       "ubuntu_pro": false,
       "estado": "sem_correcao",
@@ -11167,13 +10987,21 @@
        "CVE-2026-116320",
        "CVE-2026-116321",
        "CVE-2026-116323",
-       "CVE-2026-116325",
-       "CVE-2026-116326",
        "CVE-2026-116327",
        "CVE-2026-116330",
+       "CVE-2026-116333",
+       "CVE-2026-120146",
+       "CVE-2026-120152",
+       "CVE-2026-120153",
+       "CVE-2026-120154",
+       "CVE-2026-16237",
+       "CVE-2026-16240"
+      ],
+      "sem_impacto": [
+       "CVE-2026-116325",
+       "CVE-2026-116326",
        "CVE-2026-116331",
        "CVE-2026-116332",
-       "CVE-2026-116333",
        "CVE-2026-116335",
        "CVE-2026-116336",
        "CVE-2026-120139",
@@ -11181,20 +11009,13 @@
        "CVE-2026-120142",
        "CVE-2026-120143",
        "CVE-2026-120145",
-       "CVE-2026-120146",
        "CVE-2026-120147",
        "CVE-2026-120149",
        "CVE-2026-120150",
        "CVE-2026-120151",
-       "CVE-2026-120152",
-       "CVE-2026-120153",
-       "CVE-2026-120154",
-       "CVE-2026-16237",
-       "CVE-2026-16240",
        "CVE-2026-18447",
        "CVE-2026-6467"
       ],
-      "sem_impacto": [],
       "em_triagem": 0,
       "ubuntu_pro": false,
       "estado": "sem_correcao",
@@ -11235,13 +11056,21 @@
        "CVE-2026-116320",
        "CVE-2026-116321",
        "CVE-2026-116323",
-       "CVE-2026-116325",
-       "CVE-2026-116326",
        "CVE-2026-116327",
        "CVE-2026-116330",
+       "CVE-2026-116333",
+       "CVE-2026-120146",
+       "CVE-2026-120152",
+       "CVE-2026-120153",
+       "CVE-2026-120154",
+       "CVE-2026-16237",
+       "CVE-2026-16240"
+      ],
+      "sem_impacto": [
+       "CVE-2026-116325",
+       "CVE-2026-116326",
        "CVE-2026-116331",
        "CVE-2026-116332",
-       "CVE-2026-116333",
        "CVE-2026-116335",
        "CVE-2026-116336",
        "CVE-2026-120139",
@@ -11249,20 +11078,13 @@
        "CVE-2026-120142",
        "CVE-2026-120143",
        "CVE-2026-120145",
-       "CVE-2026-120146",
        "CVE-2026-120147",
        "CVE-2026-120149",
        "CVE-2026-120150",
        "CVE-2026-120151",
-       "CVE-2026-120152",
-       "CVE-2026-120153",
-       "CVE-2026-120154",
-       "CVE-2026-16237",
-       "CVE-2026-16240",
        "CVE-2026-18447",
        "CVE-2026-6467"
       ],
-      "sem_impacto": [],
       "em_triagem": 0,
       "ubuntu_pro": false,
       "estado": "sem_correcao",
@@ -11388,9 +11210,9 @@
      "u": "https://security-tracker.debian.org/tracker/DSA-6625-1"
     }
    ],
-   "revisao": "9849957d3daa",
+   "revisao": "6f4dda30ab7f",
    "coletado_em": "2026-11-25",
-   "atualizado_em": "2026-12-09"
+   "atualizado_em": "2026-12-11"
   },
   {
    "id": "squid-2026-11",
@@ -11419,7 +11241,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.02037,
-    "epss_percentil": 0.81942,
+    "epss_percentil": 0.81973,
     "epss_cve": "CVE-2026-61642"
    },
    "resumo": "Falhas no Squid (CVSS até 7.7).",
@@ -11644,7 +11466,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.00948,
-    "epss_percentil": 0.6266,
+    "epss_percentil": 0.62698,
     "epss_cve": "CVE-2026-132712"
    },
    "resumo": "Várias falhas no MediaWiki (CVSS até 6.5).",
@@ -11955,7 +11777,7 @@
     "prioridade_ubuntu": "high",
     "rotulo": null,
     "epss": 0.72539,
-    "epss_percentil": 0.99457,
+    "epss_percentil": 0.99458,
     "epss_cve": "CVE-2026-114938"
    },
    "resumo": "Atualizações trimestrais e extras do OpenJDK com dezenas de CVEs (componentes de rede, TLS, XML e bibliotecas).",
@@ -12492,7 +12314,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.01451,
-    "epss_percentil": 0.74529,
+    "epss_percentil": 0.7457,
     "epss_cve": "CVE-2026-92262"
    },
    "resumo": "Atualização de MySQL (73 CVEs no Ubuntu) e MariaDB.",
@@ -13019,7 +12841,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.00723,
-    "epss_percentil": 0.55628,
+    "epss_percentil": 0.5563,
     "epss_cve": "CVE-2026-135520"
    },
    "resumo": "Atualizações frequentes do Firefox ESR e do Thunderbird (10 avisos de cada no Debian desde outubro).",
@@ -13567,7 +13389,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.0034,
-    "epss_percentil": 0.29419,
+    "epss_percentil": 0.29346,
     "epss_cve": "CVE-2026-63277"
    },
    "resumo": "Documentos maliciosos podem explorar falhas do LibreOffice.",
@@ -14037,7 +13859,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.00849,
-    "epss_percentil": 0.5972,
+    "epss_percentil": 0.59742,
     "epss_cve": "CVE-2026-39919"
    },
    "resumo": "Imagens e PDFs enviados por usuários podem explorar o ImageMagick e o Ghostscript nos servidores que geram miniaturas e convertem arquivos.",
@@ -14135,17 +13957,13 @@
      {
       "pacote": "imagemagick",
       "cves_avaliados": 47,
-      "abertos": [
-       "CVE-2026-109264",
-       "CVE-2026-116157",
-       "CVE-2026-130666"
-      ],
+      "abertos": [],
       "sem_impacto": [],
       "em_triagem": 0,
-      "versao": "8:6.9.10.23+dfsg-2.1ubuntu11.11+esm19",
+      "versao": "8:6.9.10.23+dfsg-2.1ubuntu11.11+esm21",
       "ubuntu_pro": true,
-      "estado": "parcial",
-      "aviso": "USN-9585-1"
+      "estado": "pro",
+      "aviso": "USN-9762-1"
      },
      {
       "pacote": "ghostscript",
@@ -14166,17 +13984,13 @@
      {
       "pacote": "imagemagick",
       "cves_avaliados": 47,
-      "abertos": [
-       "CVE-2026-109264",
-       "CVE-2026-116157",
-       "CVE-2026-130666"
-      ],
+      "abertos": [],
       "sem_impacto": [],
       "em_triagem": 0,
-      "versao": "8:6.9.11.60+dfsg-1.3ubuntu0.22.04.5+esm19",
+      "versao": "8:6.9.11.60+dfsg-1.3ubuntu0.22.04.5+esm21",
       "ubuntu_pro": true,
-      "estado": "parcial",
-      "aviso": "USN-9585-1"
+      "estado": "pro",
+      "aviso": "USN-9762-1"
      },
      {
       "pacote": "ghostscript",
@@ -14196,17 +14010,13 @@
      {
       "pacote": "imagemagick",
       "cves_avaliados": 47,
-      "abertos": [
-       "CVE-2026-109264",
-       "CVE-2026-116157",
-       "CVE-2026-130666"
-      ],
+      "abertos": [],
       "sem_impacto": [],
       "em_triagem": 0,
-      "versao": "8:6.9.12.98+dfsg1-5.2ubuntu0.1~esm18",
+      "versao": "8:6.9.12.98+dfsg1-5.2ubuntu0.1~esm20",
       "ubuntu_pro": true,
-      "estado": "parcial",
-      "aviso": "USN-9585-1"
+      "estado": "pro",
+      "aviso": "USN-9762-1"
      },
      {
       "pacote": "ghostscript",
@@ -14226,17 +14036,13 @@
      {
       "pacote": "imagemagick",
       "cves_avaliados": 47,
-      "abertos": [
-       "CVE-2026-109264",
-       "CVE-2026-116157",
-       "CVE-2026-130666"
-      ],
+      "abertos": [],
       "sem_impacto": [],
       "em_triagem": 0,
-      "versao": "8:7.1.2.18+dfsg1-1ubuntu0.1~esm7",
+      "versao": "8:7.1.2.18+dfsg1-1ubuntu0.1~esm9",
       "ubuntu_pro": true,
-      "estado": "parcial",
-      "aviso": "USN-9585-1"
+      "estado": "pro",
+      "aviso": "USN-9762-1"
      },
      {
       "pacote": "ghostscript",
@@ -14302,9 +14108,9 @@
      "u": "https://ubuntu.com/security/notices/USN-8949-1"
     }
    ],
-   "revisao": "0b4ecfba50d4",
+   "revisao": "7baea3b108ff",
    "coletado_em": "2026-11-25",
-   "atualizado_em": "2026-12-09"
+   "atualizado_em": "2026-12-11"
   },
   {
    "id": "dns-bind-unbound-pdns",
@@ -14356,7 +14162,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.00903,
-    "epss_percentil": 0.6129,
+    "epss_percentil": 0.61317,
     "epss_cve": "CVE-2026-94300"
    },
    "resumo": "Várias falhas nos servidores DNS mais usados, incluindo negação de serviço e envenenamento de cache.",
@@ -14919,7 +14725,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.09692,
-    "epss_percentil": 0.95683,
+    "epss_percentil": 0.95691,
     "epss_cve": "CVE-2026-20213"
    },
    "resumo": "Correções em componentes de e-mail e listas de discussão.",
@@ -15572,7 +15378,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.00473,
-    "epss_percentil": 0.42597,
+    "epss_percentil": 0.42529,
     "epss_cve": "CVE-2026-78126"
    },
    "resumo": "Falhas no radsecproxy (usado na federação eduroam) e nas VPNs strongSwan e OpenVPN.",
@@ -15808,7 +15614,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.00292,
-    "epss_percentil": 0.23259,
+    "epss_percentil": 0.23167,
     "epss_cve": "CVE-2026-102702"
    },
    "resumo": "Falhas no hipervisor Xen podem permitir que uma VM afete o host ou outras VMs.",
@@ -16027,7 +15833,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.32901,
-    "epss_percentil": 0.98411,
+    "epss_percentil": 0.98414,
     "epss_cve": "CVE-2026-66066"
    },
    "resumo": "Falhas no interpretador Ruby e no Rails empacotados pela distro.",
@@ -16390,7 +16196,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.0085,
-    "epss_percentil": 0.59728,
+    "epss_percentil": 0.59749,
     "epss_cve": "CVE-2026-121373"
    },
    "resumo": "Falhas no framework PHP Symfony empacotado pela distro.",
@@ -16662,7 +16468,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.00785,
-    "epss_percentil": 0.5771,
+    "epss_percentil": 0.57719,
     "epss_cve": "CVE-2025-69534"
    },
    "resumo": "Falhas no Tornado (servidor web), no Pillow (imagens) e no Python 3.11.",
@@ -16869,9 +16675,6 @@
       "pacote": "python3.14",
       "cves_avaliados": 9,
       "abertos": [
-       "CVE-2026-15310",
-       "CVE-2026-15806",
-       "CVE-2026-17084",
        "CVE-2026-3276"
       ],
       "sem_impacto": [],
@@ -16932,9 +16735,6 @@
       "pacote": "python3.14",
       "cves_avaliados": 9,
       "abertos": [
-       "CVE-2026-15310",
-       "CVE-2026-15806",
-       "CVE-2026-17084",
        "CVE-2026-3276"
       ],
       "sem_impacto": [],
@@ -16956,9 +16756,9 @@
      "u": "https://ubuntu.com/security/notices/USN-8952-1"
     }
    ],
-   "revisao": "a22809e2b7c8",
+   "revisao": "ffd3fc262858",
    "coletado_em": "2026-11-25",
-   "atualizado_em": "2026-12-04"
+   "atualizado_em": "2026-12-11"
   },
   {
    "id": "sistema-base-2026-11",
@@ -17022,7 +16822,7 @@
     "prioridade_ubuntu": "high",
     "rotulo": null,
     "epss": 0.00885,
-    "epss_percentil": 0.6077,
+    "epss_percentil": 0.60794,
     "epss_cve": "CVE-2026-119741"
    },
    "resumo": "Falhas em ferramentas presentes em praticamente todo servidor; algumas permitem escalada local de privilégio (inclui pam_namespace, CVE-2025-6020, CVSS 7.8, corrigido no Debian 12 pelo DLA-4941-1).",
@@ -17547,7 +17347,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.01626,
-    "epss_percentil": 0.77222,
+    "epss_percentil": 0.77261,
     "epss_cve": "CVE-2026-123655"
    },
    "resumo": "18 CVE(s) publicados na NVD nos últimos 90 dias; 2 com nota 7,0 ou mais. Maior nota: 7.5 (CVE-2026-123655).",
@@ -17831,7 +17631,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.00691,
-    "epss_percentil": 0.54461,
+    "epss_percentil": 0.54445,
     "epss_cve": "CVE-2026-139990"
    },
    "resumo": "12 CVE(s) publicados na NVD nos últimos 90 dias; 7 com nota 7,0 ou mais. Maior nota: 9.2 (CVE-2026-52848).",
@@ -18036,7 +17836,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.00237,
-    "epss_percentil": 0.15652,
+    "epss_percentil": 0.1557,
     "epss_cve": "CVE-2021-48028"
    },
    "resumo": "1 CVE(s) publicados na NVD nos últimos 90 dias; 0 com nota 7,0 ou mais. Maior nota: 5.3 (CVE-2021-48028).",
@@ -18104,6 +17904,99 @@
    "atualizado_em": "2026-11-27"
   },
   {
+   "id": "nvd-dspace",
+   "titulo": "DSpace: CVEs recentes",
+   "tecnologia": "publicacao",
+   "tipo": "manual",
+   "situacao": "urgente",
+   "exploracao": "",
+   "kev_cves": [],
+   "kev": null,
+   "kev_prazo": null,
+   "ransomware": false,
+   "publicado_em": "2026-12-10",
+   "cves": [
+    "CVE-2026-149254"
+   ],
+   "pontuacao": {
+    "valor": 7.6,
+    "versao": "3.1",
+    "fonte": "NVD",
+    "cve": "CVE-2026-149254",
+    "com_nota": 1,
+    "total_cves": 1,
+    "prioridade_ubuntu": null,
+    "rotulo": null,
+    "epss": 0.00811,
+    "epss_percentil": 0.58547,
+    "epss_cve": "CVE-2026-149254"
+   },
+   "resumo": "1 CVE(s) publicados na NVD nos últimos 90 dias; 1 com nota 7,0 ou mais. Maior nota: 7.6 (CVE-2026-149254).",
+   "afetadas": "A NVD ainda não detalhou versões para estes CVEs; veja cada CVE e o aviso do fornecedor.",
+   "cves_detalhe": [
+    {
+     "cve": "CVE-2026-149254",
+     "nota": 7.6,
+     "cvss": "3.1",
+     "publicado": "2026-12-10",
+     "kev": null,
+     "corrigido_em": [],
+     "resumo": "DSpace before 8.5, 9.4, and 10.1 allows a submitter to trigger directory traversal (for write operations) via traversal sequences in a bitstream name.",
+     "epss": 0.00811
+    }
+   ],
+   "decisao": {
+    "codigo": "acompanhar",
+    "rotulo": "Acompanhar",
+    "prazo_dias": 90,
+    "referencia": "2026-12-11",
+    "vence_em": "2027-03-11",
+    "exposto": false,
+    "exploracao": "none",
+    "automatizavel": false,
+    "impacto_total": false,
+    "missao": "media",
+    "fontes": [
+     "derivado do CVSS, KEV e EPSS"
+    ]
+   },
+   "inventario": null,
+   "alertas_nacionais": [],
+   "fonte_nvd": true,
+   "softwares": [
+    "Repositório institucional"
+   ],
+   "mitigacao": [
+    "Atualizar para o último release do ramo"
+   ],
+   "como_verificar": "Rodapé da interface ou dspace version",
+   "correcao_app": "Atualize o backend (mvn package e ant update no dspace-installer) e o frontend Angular para o mesmo release; depois reinicie o Tomcat.",
+   "rollback_app": "Restaure o diretório [dspace] e o banco a partir do backup feito antes.",
+   "app": {
+    "tipo": "dspace",
+    "estrito": false,
+    "minimos": [
+     "8.5",
+     "9.4"
+    ],
+    "derivado": true,
+    "info": false
+   },
+   "upstream_minimos": [],
+   "plugins": [],
+   "bibliotecas": [],
+   "linhas": {},
+   "referencias": [
+    {
+     "t": "DSpace",
+     "u": "https://github.com/DSpace/DSpace/security/advisories"
+    }
+   ],
+   "revisao": "036f53b535fa",
+   "coletado_em": "2026-12-11",
+   "atualizado_em": "2026-12-11"
+  },
+  {
    "id": "nvd-koha",
    "titulo": "Koha: CVEs recentes",
    "tecnologia": "bibliotecas-acervo",
@@ -18127,9 +18020,9 @@
     "total_cves": 1,
     "prioridade_ubuntu": null,
     "rotulo": null,
-    "epss": null,
-    "epss_percentil": null,
-    "epss_cve": null
+    "epss": 0.00419,
+    "epss_percentil": 0.38177,
+    "epss_cve": "CVE-2026-16031"
    },
    "resumo": "1 CVE(s) publicados na NVD nos últimos 90 dias; 1 com nota 7,0 ou mais. Maior nota: 7.1 (CVE-2026-16031).",
    "afetadas": "A NVD ainda não detalhou versões para estes CVEs; veja cada CVE e o aviso do fornecedor.",
@@ -18142,7 +18035,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Time-based blind SQL injection vulnerability in Koha’s item search functionality. The ‘q’ parameter in the ‘catalogue/itemsearch.pl’ file is incorporated into an SQL query without proper parameterization or validation. An authenticated remote attacker with rea",
-     "epss": null
+     "epss": 0.00419
     }
    ],
    "decisao": {
@@ -18210,7 +18103,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.00803,
-    "epss_percentil": 0.583,
+    "epss_percentil": 0.58313,
     "epss_cve": "CVE-2026-62970"
    },
    "resumo": "4 CVE(s) publicados na NVD nos últimos 90 dias; 3 com nota 7,0 ou mais. Maior nota: 9.8 (CVE-2026-136071).",
@@ -18258,19 +18151,18 @@
     }
    ],
    "decisao": {
-    "codigo": "acompanhar",
-    "rotulo": "Acompanhar",
-    "prazo_dias": 90,
+    "codigo": "agir_em_breve",
+    "rotulo": "Agir em breve",
+    "prazo_dias": 7,
     "referencia": "2026-12-02",
-    "vence_em": "2027-03-02",
+    "vence_em": "2026-12-09",
     "exposto": false,
-    "exploracao": "none",
+    "exploracao": "poc",
     "automatizavel": true,
     "impacto_total": true,
     "missao": "media",
     "fontes": [
-     "CISA (SSVC na NVD)",
-     "derivado do CVSS, KEV e EPSS"
+     "CISA (SSVC na NVD)"
     ]
    },
    "inventario": null,
@@ -18616,7 +18508,7 @@
     "prioridade_ubuntu": "medium",
     "rotulo": null,
     "epss": 0.00531,
-    "epss_percentil": 0.46488,
+    "epss_percentil": 0.46437,
     "epss_cve": "CVE-2026-125635"
    },
    "resumo": "1 CVE(s) publicados na NVD nos últimos 90 dias; 0 com nota 7,0 ou mais. Maior nota: 4.3 (CVE-2026-125635).",
@@ -18722,7 +18614,7 @@
       "versao": "2:4.19.5+dfsg-4ubuntu9.9",
       "ubuntu_pro": false,
       "estado": "corrigido",
-      "aviso": "USN-9472-1"
+      "aviso": ""
      }
     ],
     "u2604": [
@@ -18735,7 +18627,7 @@
       "versao": "2:4.23.6+dfsg-1ubuntu2.4",
       "ubuntu_pro": false,
       "estado": "corrigido",
-      "aviso": "USN-9472-1"
+      "aviso": ""
      }
     ],
     "el8": [
@@ -18794,9 +18686,9 @@
     ]
    },
    "referencias": [],
-   "revisao": "7bf841088747",
+   "revisao": "23f4c8b51622",
    "coletado_em": "2026-11-30",
-   "atualizado_em": "2026-12-05"
+   "atualizado_em": "2026-12-11"
   },
   {
    "id": "nvd-zabbix",
@@ -18823,7 +18715,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.00328,
-    "epss_percentil": 0.27889,
+    "epss_percentil": 0.27808,
     "epss_cve": "CVE-2026-110338"
    },
    "resumo": "1 CVE(s) publicados na NVD nos últimos 90 dias; 1 com nota 7,0 ou mais. Maior nota: 8.2 (CVE-2026-110338).",
@@ -18977,7 +18869,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.01146,
-    "epss_percentil": 0.6814,
+    "epss_percentil": 0.68181,
     "epss_cve": "CVE-2026-114160"
    },
    "resumo": "21 CVE(s) publicados na NVD nos últimos 90 dias; 7 com nota 7,0 ou mais. Maior nota: 9.8 (CVE-2026-114160).",
@@ -19041,7 +18933,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Grafana's signup completion endpoint did not verify that the caller controlled the email address supplied in the request. On an instance where user signup is enabled, an unauthenticated attacker could complete signup for an address they did not control: no ver",
-     "epss": null
+     "epss": 0.00606
     },
     {
      "cve": "CVE-2026-102589",
@@ -19151,7 +19043,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Grafana OSS and Grafana Enterprise include the full download URL of each plugin configured for installation at startup (through [plugins] preinstall, preinstall_sync or the GF_INSTALL_PLUGINS environment variable) in the frontend settings served to unauthentic",
-     "epss": null
+     "epss": 0.00623
     },
     {
      "cve": "CVE-2026-110289",
@@ -19181,7 +19073,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "A user with Viewer permissions can use a path traversal in the Jaeger data source plugin to send arbitrary GET requests to the configured Jaeger backend, with the data source's credentials attached, and read back limited responses. This can reach backend endpo",
-     "epss": null
+     "epss": 0.00582
     },
     {
      "cve": "CVE-2026-110337",
@@ -19296,7 +19188,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.01486,
-    "epss_percentil": 0.75154,
+    "epss_percentil": 0.75195,
     "epss_cve": "CVE-2026-136835"
    },
    "resumo": "40 CVE(s) publicados na NVD nos últimos 90 dias; 5 com nota 7,0 ou mais. Maior nota: 9.9 (CVE-2026-136835).",
@@ -19340,7 +19232,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Jenkins Git client Plugin 6.7.1 and earlier does not validate the remote URL and the refspec when pushing to a remote repository, allowing attackers able to control the remote URL or the tag name of a push (e.g., through a build parameter) to execute arbitrary",
-     "epss": null
+     "epss": 0.00783
     },
     {
      "cve": "CVE-2026-136836",
@@ -19360,7 +19252,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Jenkins GitHub Branch Source Plugin 1988.v87ea_66346560 and earlier treats pull requests from forks owned by the same user or organization as the origin repository as trusted, allowing attackers able to submit pull requests from such forks to change the Jenkin",
-     "epss": null
+     "epss": 0.0076
     },
     {
      "cve": "CVE-2026-136842",
@@ -19390,7 +19282,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier only checks whether the recipient address ends with the allowed domains configured in the global configuration, allowing attackers with Item/Configure permission to have emails sent to recipients ",
-     "epss": null
+     "epss": 0.00682
     },
     {
      "cve": "CVE-2026-148507",
@@ -19400,7 +19292,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Jenkins ORAS Artifact Manager Plugin 15.vf6b_b_89da_9103 and earlier stores the artifacts and stashes of jobs whose names only differ in letter case or special characters in the same location of the OCI registry, allowing attackers with Item/Read permission on",
-     "epss": null
+     "epss": 0.00743
     },
     {
      "cve": "CVE-2026-148502",
@@ -19410,7 +19302,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Jenkins Generic Webhook Trigger Plugin 2.4.3 and earlier does not limit the size of request bodies it reads into memory when processing webhook requests, allowing unauthenticated attackers to cause a denial of service by sending requests with excessively large",
-     "epss": null
+     "epss": 0.01072
     },
     {
      "cve": "CVE-2026-136840",
@@ -19570,7 +19462,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Jenkins Git client Plugin 6.7.1 and earlier provides the credentials configured for a Git repository to any server requesting them while pulling Git LFS objects, allowing attackers able to control the contents of a Git repository to capture the credentials con",
-     "epss": null
+     "epss": 0.00841
     },
     {
      "cve": "CVE-2026-148496",
@@ -19580,7 +19472,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier does not validate the email addresses configured in user profiles when resolving users as recipients of email notifications, allowing attackers with Overall/Read permission to cause email notifica",
-     "epss": null
+     "epss": 0.00704
     },
     {
      "cve": "CVE-2026-148498",
@@ -19590,7 +19482,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier documents that enabling the global configuration option \"Require Administrator for Template Testing\" restricts email template testing to administrators, but only requires Overall/Manage permission",
-     "epss": null
+     "epss": 0.00841
     },
     {
      "cve": "CVE-2026-148499",
@@ -19600,7 +19492,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier does not apply the restrictions on triggers configured by watchers to triggers submitted through the user account configuration form, allowing attackers with Item/Read permission who watch a job t",
-     "epss": null
+     "epss": 0.0048
     },
     {
      "cve": "CVE-2026-148501",
@@ -19610,7 +19502,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Jenkins Config File Provider Plugin 1015.v4567853b_8df9 and earlier does not mask (i.e., replace with asterisks) credentials specified in configuration files when they're written to the build log in some cases, allowing attackers with Item/Read permission to o",
-     "epss": null
+     "epss": 0.00917
     },
     {
      "cve": "CVE-2026-148504",
@@ -19620,7 +19512,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "A missing permission check in Jenkins MCP Server Plugin 0.196.vf1b_3e3eb_005a_ and earlier allows attackers with Overall/Read permission, but lacking Item/Read permission, to obtain details of queue items for jobs they do not have permission to view.",
-     "epss": null
+     "epss": 0.00841
     },
     {
      "cve": "CVE-2026-148505",
@@ -19630,7 +19522,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Missing permission checks in Jenkins OpenText Application Automation Tools Plugin 26.3 and earlier allow attackers with Overall/Read permission to enumerate the Software Delivery Management servers configured in the global configuration, and to list the worksp",
-     "epss": null
+     "epss": 0.00841
     },
     {
      "cve": "CVE-2026-148506",
@@ -19640,7 +19532,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Jenkins ORAS Parameters Plugin 50.v2e55a_84cdd0d and earlier does not set the appropriate context for credentials lookup, allowing attackers with Item/Configure permission to access and capture credentials they are not entitled to.",
-     "epss": null
+     "epss": 0.00917
     },
     {
      "cve": "CVE-2026-148503",
@@ -19650,7 +19542,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Missing permission checks in Jenkins GitLab Branch Source Plugin 750.v73c84b_04428f and earlier allow attackers with Item/Read permission to connect to a configured GitLab server using attacker-specified credentials IDs obtained through another method, enumera",
-     "epss": null
+     "epss": 0.00556
     },
     {
      "cve": "CVE-2026-148492",
@@ -19660,7 +19552,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Jenkins Git Plugin 5.11.0 and earlier restricts checking out repositories from the Jenkins controller's file system, but applies this restriction to the repository URL before build parameters in it are expanded, allowing attackers with Item/Configure permissio",
-     "epss": null
+     "epss": 0.00657
     },
     {
      "cve": "CVE-2026-148493",
@@ -19670,7 +19562,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Jenkins Git Plugin 5.11.0 and earlier does not apply the restriction on checking out repositories from the Jenkins controller's file system to operations on Git SCM sources, such as listing branches and tags or reading files from repositories, allowing attacke",
-     "epss": null
+     "epss": 0.00686
     },
     {
      "cve": "CVE-2026-148494",
@@ -19680,7 +19572,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Jenkins Pipeline: Input Step Plugin 568.v0c9db_2652741 and earlier does not require Credentials/Use Item permission from users who submit a credentials parameter of an input step with credentials other than the default value, allowing attackers with Build perm",
-     "epss": null
+     "epss": 0.00686
     },
     {
      "cve": "CVE-2026-84164",
@@ -19700,7 +19592,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "Jenkins Email Extension Plugin 2038.v7b_8817a_499d9 and earlier does not check that watchers have Item/Workspace permission when attaching workspace files to emails sent to them, allowing attackers with Item/Read permission, but lacking Item/Workspace permissi",
-     "epss": null
+     "epss": 0.00308
     }
    ],
    "decisao": {
@@ -19771,7 +19663,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.00321,
-    "epss_percentil": 0.26962,
+    "epss_percentil": 0.26881,
     "epss_cve": "CVE-2026-99744"
    },
    "resumo": "1 CVE(s) publicados na NVD nos últimos 90 dias; 1 com nota 7,0 ou mais. Maior nota: 7.1 (CVE-2026-99744).",
@@ -19850,7 +19742,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.02721,
-    "epss_percentil": 0.86675,
+    "epss_percentil": 0.86697,
     "epss_cve": "CVE-2026-92182"
    },
    "resumo": "1 CVE(s) publicados na NVD nos últimos 90 dias; 1 com nota 7,0 ou mais. Maior nota: 8.8 (CVE-2026-92182).",
@@ -19932,7 +19824,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.01969,
-    "epss_percentil": 0.81312,
+    "epss_percentil": 0.81344,
     "epss_cve": "CVE-2026-123025"
    },
    "resumo": "4 CVE(s) publicados na NVD nos últimos 90 dias; 2 com nota 7,0 ou mais. Maior nota: 9.4 (CVE-2026-123025).",
@@ -20041,7 +19933,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.00321,
-    "epss_percentil": 0.26962,
+    "epss_percentil": 0.26881,
     "epss_cve": "CVE-2026-99744"
    },
    "resumo": "1 CVE(s) publicados na NVD nos últimos 90 dias; 1 com nota 7,0 ou mais. Maior nota: 7.1 (CVE-2026-99744).",
@@ -20126,7 +20018,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.00752,
-    "epss_percentil": 0.56652,
+    "epss_percentil": 0.56657,
     "epss_cve": "CVE-2026-132808"
    },
    "resumo": "7 CVE(s) publicados na NVD nos últimos 90 dias; 7 com nota 7,0 ou mais. Maior nota: 9.9 (CVE-2026-132802).",
@@ -20265,7 +20157,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.02435,
-    "epss_percentil": 0.84961,
+    "epss_percentil": 0.84987,
     "epss_cve": "CVE-2026-124577"
    },
    "resumo": "1 CVE(s) publicados na NVD nos últimos 90 dias; 1 com nota 7,0 ou mais. Maior nota: 8.9 (CVE-2026-124577).",
@@ -20327,16 +20219,18 @@
    "tecnologia": "vpn-firewall",
    "tipo": "manual",
    "situacao": "explorado",
-   "exploracao": "Inclui CVE no catálogo KEV da CISA: CVE-2026-104286 (desde 2026-10-01)",
+   "exploracao": "Inclui CVE no catálogo KEV da CISA: CVE-2026-104286 (desde 2026-10-01), CVE-2026-147577 (desde 2026-12-10)",
    "kev_cves": [
-    "CVE-2026-104286"
+    "CVE-2026-104286",
+    "CVE-2026-147577"
    ],
    "kev": "2026-10-01",
    "kev_prazo": "2026-10-04",
    "ransomware": false,
-   "publicado_em": "2026-12-09",
+   "publicado_em": "2026-12-10",
    "cves": [
     "CVE-2026-104286",
+    "CVE-2026-147577",
     "CVE-2026-126261",
     "CVE-2026-126147",
     "CVE-2026-126148",
@@ -20346,7 +20240,6 @@
     "CVE-2026-126263",
     "CVE-2026-126260",
     "CVE-2026-142383",
-    "CVE-2026-147577",
     "CVE-2026-149137",
     "CVE-2026-121529",
     "CVE-2026-126254",
@@ -20386,6 +20279,7 @@
     "CVE-2026-126176",
     "CVE-2026-126177",
     "CVE-2026-126245",
+    "CVE-2026-142384",
     "CVE-2026-126181",
     "CVE-2026-126152",
     "CVE-2026-126149",
@@ -20459,16 +20353,16 @@
     "versao": "3.1",
     "fonte": "NVD",
     "cve": "CVE-2026-104286",
-    "com_nota": 117,
-    "total_cves": 117,
+    "com_nota": 118,
+    "total_cves": 118,
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.48443,
-    "epss_percentil": 0.98908,
+    "epss_percentil": 0.9891,
     "epss_cve": "CVE-2026-104286"
    },
-   "resumo": "117 CVE(s) publicados na NVD nos últimos 90 dias; 107 com nota 7,0 ou mais. Maior nota: 9.8 (CVE-2026-104286).",
-   "afetadas": "Versões corrigidas citadas na NVD: 7.4.9, 7.6.7, 8.0.2",
+   "resumo": "118 CVE(s) publicados na NVD nos últimos 90 dias; 108 com nota 7,0 ou mais. Maior nota: 9.8 (CVE-2026-104286).",
+   "afetadas": "Versões corrigidas citadas na NVD: 7.4.9, 7.6.7, 8.0.2, 8.0.3",
    "cves_detalhe": [
     {
      "cve": "CVE-2026-104286",
@@ -20483,6 +20377,18 @@
      ],
      "resumo": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 through 7.6.6, FortiMail 7.4.0 through 7.4.8, FortiMail 7.2.0 through 7.2.9, FortiMail 7.0 all versions m",
      "epss": 0.48443
+    },
+    {
+     "cve": "CVE-2026-147577",
+     "nota": 9.8,
+     "cvss": "3.1",
+     "publicado": "2026-12-09",
+     "kev": "2026-12-10",
+     "corrigido_em": [
+      "8.0.3"
+     ],
+     "resumo": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 thro",
+     "epss": 0.00991
     },
     {
      "cve": "CVE-2026-126261",
@@ -20572,17 +20478,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiWeb 8.0.2 through 8.0.5, FortiWeb 7.6.5 through 7.6.9, FortiWeb 7.4.10 through 7.4.12, FortiWeb 7.2.12 may allow a remote unauthenticated attacker ",
-     "epss": null
-    },
-    {
-     "cve": "CVE-2026-147577",
-     "nota": 9.8,
-     "cvss": "3.1",
-     "publicado": "2026-12-09",
-     "kev": null,
-     "corrigido_em": [],
-     "resumo": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.1 through 8.0.2, FortiAnalyzer 7.6.8, FortiAnalyzer Cloud 8.0.1 through 8.0.2, FortiAnalyzer Cloud 7.6.8, FortiManager 8.0.1 through 8.0.2, FortiManager 7.6.8, FortiManager Cloud 8.0.1 thro",
-     "epss": null
+     "epss": 0.0166
     },
     {
      "cve": "CVE-2026-149137",
@@ -20592,7 +20488,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "An improper limitation of a pathname to a restricted directory ('path traversal') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnaly",
-     "epss": null
+     "epss": 0.01031
     },
     {
      "cve": "CVE-2026-121529",
@@ -20702,7 +20598,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "An improper authentication vulnerability in Fortinet FortiAnalyzer 8.0.0, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 throug",
-     "epss": null
+     "epss": 0.00721
     },
     {
      "cve": "CVE-2026-149138",
@@ -20712,7 +20608,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "A weak password recovery mechanism for forgotten password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.4, FortiAuthenticator 6.6.0 through 6.6.11 may allow an unauthenticated attacker to gain unauthorized access to user accounts.",
-     "epss": null
+     "epss": 0.00683
     },
     {
      "cve": "CVE-2026-126257",
@@ -20772,7 +20668,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "An Improper Neutralization of Special Elements used in an OS Command ('OS Command Injection') vulnerability [CWE-78] vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated attacker to execute unauthorized code on the underlying system via crafted",
-     "epss": null
+     "epss": 0.01733
     },
     {
      "cve": "CVE-2026-126162",
@@ -20842,7 +20738,7 @@
      "kev": null,
      "corrigido_em": [],
      "resumo": "A improper access control vulnerability in Fortinet FortiSIEM 7.5.0 may allow an authenticated user to disclose information via crafted requests.",
-     "epss": null
+     "epss": 0.00552
     },
     {
      "cve": "CVE-2026-126160",
@@ -20879,16 +20775,15 @@
     "codigo": "agir_agora",
     "rotulo": "Agir agora",
     "prazo_dias": 1,
-    "referencia": "2026-11-25",
-    "vence_em": "2026-11-26",
+    "referencia": "2026-12-10",
+    "vence_em": "2026-12-11",
     "exposto": false,
     "exploracao": "active",
     "automatizavel": true,
     "impacto_total": true,
     "missao": "alta",
     "fontes": [
-     "CISA (SSVC na NVD)",
-     "derivado do CVSS, KEV e EPSS"
+     "CISA (SSVC na NVD)"
     ]
    },
    "inventario": null,
@@ -20923,9 +20818,9 @@
      "u": "https://www.fortiguard.com/psirt"
     }
    ],
-   "revisao": "8ece02b9b996",
+   "revisao": "bcdffed87633",
    "coletado_em": "2026-11-25",
-   "atualizado_em": "2026-12-09"
+   "atualizado_em": "2026-12-11"
   },
   {
    "id": "nvd-veeam",
@@ -20979,7 +20874,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.00967,
-    "epss_percentil": 0.63226,
+    "epss_percentil": 0.63263,
     "epss_cve": "CVE-2026-105479"
    },
    "resumo": "28 CVE(s) publicados na NVD nos últimos 90 dias; 23 com nota 7,0 ou mais. Maior nota: 9.5 (CVE-2026-108144).",
@@ -21320,7 +21215,7 @@
    "kev": null,
    "kev_prazo": null,
    "ransomware": false,
-   "publicado_em": "2026-12-03",
+   "publicado_em": "2026-12-10",
    "cves": [
     "CVE-2026-93646",
     "CVE-2026-137834",
@@ -21333,7 +21228,6 @@
     "CVE-2026-137839",
     "CVE-2026-137840",
     "CVE-2026-137841",
-    "CVE-2026-93644",
     "CVE-2026-137843",
     "CVE-2026-137844",
     "CVE-2026-137845",
@@ -21348,6 +21242,8 @@
     "CVE-2026-137853",
     "CVE-2026-137854",
     "CVE-2026-137846",
+    "CVE-2026-93644",
+    "CVE-2026-93632",
     "CVE-2026-137842",
     "CVE-2026-137855"
    ],
@@ -21356,15 +21252,15 @@
     "versao": "3.1",
     "fonte": "NVD",
     "cve": "CVE-2026-93646",
-    "com_nota": 28,
-    "total_cves": 28,
+    "com_nota": 29,
+    "total_cves": 29,
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.02149,
-    "epss_percentil": 0.82915,
+    "epss_percentil": 0.82943,
     "epss_cve": "CVE-2026-93646"
    },
-   "resumo": "28 CVE(s) publicados na NVD nos últimos 90 dias; 25 com nota 7,0 ou mais. Maior nota: 9.8 (CVE-2026-93646).",
+   "resumo": "29 CVE(s) publicados na NVD nos últimos 90 dias; 24 com nota 7,0 ou mais. Maior nota: 9.8 (CVE-2026-93646).",
    "afetadas": "A NVD ainda não detalhou versões para estes CVEs; veja cada CVE e o aviso do fornecedor.",
    "cves_detalhe": [
     {
@@ -21476,16 +21372,6 @@
      "corrigido_em": [],
      "resumo": "A stored cross-site scripting vulnerability in the Classic Web Client of Zimbra Collaboration Suite (ZCS) allows an ordinary mailbox user to execute JavaScript through a shared contact. Contact creation accepts caller-supplied imagepart and zimletImage fields,",
      "epss": 0.00465
-    },
-    {
-     "cve": "CVE-2026-93644",
-     "nota": 8.6,
-     "cvss": "3.1",
-     "publicado": "2026-12-03",
-     "kev": null,
-     "corrigido_em": [],
-     "resumo": "A server-side request forgery vulnerability in the OnlyOffice integration of Zimbra Collaboration Suite (ZCS) allows a holder of an editor token to retrieve information from HTTP services reachable by the document server. The downloadas handler accepts an unsi",
-     "epss": 0.00531
     },
     {
      "cve": "CVE-2026-137843",
@@ -21628,6 +21514,26 @@
      "epss": 0.00498
     },
     {
+     "cve": "CVE-2026-93644",
+     "nota": 5.3,
+     "cvss": "3.1",
+     "publicado": "2026-12-03",
+     "kev": null,
+     "corrigido_em": [],
+     "resumo": "A server-side request forgery vulnerability in the OnlyOffice integration of Zimbra Collaboration Suite (ZCS) allows a holder of an editor token to retrieve information from HTTP services reachable by the document server. The downloadas handler accepts an unsi",
+     "epss": 0.00531
+    },
+    {
+     "cve": "CVE-2026-93632",
+     "nota": 5.0,
+     "cvss": "3.1",
+     "publicado": "2026-12-10",
+     "kev": null,
+     "corrigido_em": [],
+     "resumo": "An authenticated server-side request forgery vulnerability in the data-source testing functionality of Zimbra Collaboration Suite (ZCS) allows an ordinary user with account options enabled to probe otherwise unreachable services. TestDataSourceRequest accepts ",
+     "epss": null
+    },
+    {
      "cve": "CVE-2026-137842",
      "nota": 4.7,
      "cvss": "3.1",
@@ -21681,9 +21587,9 @@
    "bibliotecas": [],
    "linhas": {},
    "referencias": [],
-   "revisao": "0940088ad675",
+   "revisao": "0db817ea8a50",
    "coletado_em": "2026-12-04",
-   "atualizado_em": "2026-12-04"
+   "atualizado_em": "2026-12-11"
   },
   {
    "id": "nvd-exchange-sharepoint",
@@ -21727,7 +21633,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.03058,
-    "epss_percentil": 0.88142,
+    "epss_percentil": 0.88163,
     "epss_cve": "CVE-2026-145693"
    },
    "resumo": "16 CVE(s) publicados na NVD nos últimos 90 dias; 16 com nota 7,0 ou mais. Maior nota: 9.9 (CVE-2026-120002).",
@@ -21981,12 +21887,15 @@
    "kev": "2026-09-27",
    "kev_prazo": "2026-09-30",
    "ransomware": false,
-   "publicado_em": "2026-11-13",
+   "publicado_em": "2026-12-10",
    "cves": [
     "CVE-2026-88771",
     "CVE-2026-88772",
     "CVE-2026-88779",
     "CVE-2026-107412",
+    "CVE-2026-141110",
+    "CVE-2026-141122",
+    "CVE-2026-141123",
     "CVE-2026-120869",
     "CVE-2026-120868",
     "CVE-2026-107407",
@@ -21996,6 +21905,10 @@
     "CVE-2026-107415",
     "CVE-2026-111334",
     "CVE-2026-120864",
+    "CVE-2026-141111",
+    "CVE-2026-141112",
+    "CVE-2026-141113",
+    "CVE-2026-141120",
     "CVE-2026-107411",
     "CVE-2026-107413",
     "CVE-2026-107414",
@@ -22009,8 +21922,15 @@
     "CVE-2026-120863",
     "CVE-2026-120865",
     "CVE-2026-120867",
+    "CVE-2026-141115",
+    "CVE-2026-141116",
+    "CVE-2026-141117",
+    "CVE-2026-141118",
+    "CVE-2026-141121",
     "CVE-2026-111336",
+    "CVE-2026-141119",
     "CVE-2026-120866",
+    "CVE-2026-141114",
     "CVE-2026-111333",
     "CVE-2026-111335",
     "CVE-2026-111338",
@@ -22021,15 +21941,15 @@
     "versao": "4.0",
     "fonte": "NVD",
     "cve": "CVE-2026-88771",
-    "com_nota": 32,
-    "total_cves": 32,
+    "com_nota": 46,
+    "total_cves": 46,
     "prioridade_ubuntu": null,
     "rotulo": null,
-    "epss": 0.79097,
-    "epss_percentil": 0.99608,
+    "epss": 0.83116,
+    "epss_percentil": 0.99682,
     "epss_cve": "CVE-2026-88771"
    },
-   "resumo": "32 CVE(s) publicados na NVD nos últimos 90 dias; 28 com nota 7,0 ou mais. Maior nota: 9.5 (CVE-2026-88771).",
+   "resumo": "46 CVE(s) publicados na NVD nos últimos 90 dias; 42 com nota 7,0 ou mais. Maior nota: 9.5 (CVE-2026-88771).",
    "afetadas": "Versões corrigidas citadas na NVD: 13.1-37.282, 13.1-64.23, 13.1-64.28, 13.1.37.279, 14.1-73.37, 14.1-73.41",
    "cves_detalhe": [
     {
@@ -22044,7 +21964,7 @@
       "14.1-73.37"
      ],
      "resumo": "Improper input validation vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects ADC: before 14.1-73.37, before 13.1-64.23, before 14.1-73.37 FIPS, and before 13.1.37.279 FIPS and NDcPP; Gateway: before 14.1-73.37 and before 13.",
-     "epss": 0.79097
+     "epss": 0.83116
     },
     {
      "cve": "CVE-2026-88772",
@@ -22083,6 +22003,36 @@
      "corrigido_em": [],
      "resumo": "Multiple Memory overflow vulnerabilities can lead to unpredictable or erroneous behavior and Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
      "epss": 0.00398
+    },
+    {
+     "cve": "CVE-2026-141110",
+     "nota": 9.4,
+     "cvss": "4.0",
+     "publicado": "2026-12-10",
+     "kev": null,
+     "corrigido_em": [],
+     "resumo": "Vulnerability in Citrix NetScaler SVM. This issue affects NetScaler SVM: before 14.1-73.64 and before 13.1-64.43.",
+     "epss": null
+    },
+    {
+     "cve": "CVE-2026-141122",
+     "nota": 9.4,
+     "cvss": "4.0",
+     "publicado": "2026-12-10",
+     "kev": null,
+     "corrigido_em": [],
+     "resumo": "Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36.",
+     "epss": null
+    },
+    {
+     "cve": "CVE-2026-141123",
+     "nota": 9.4,
+     "cvss": "4.0",
+     "publicado": "2026-12-10",
+     "kev": null,
+     "corrigido_em": [],
+     "resumo": "Vulnerability in Citrix NetScaler Console. This issue affects NetScaler Console: before 14.1-74.36.",
+     "epss": null
     },
     {
      "cve": "CVE-2026-120869",
@@ -22173,6 +22123,46 @@
      "corrigido_em": [],
      "resumo": "Memory overflow in ICA proxy can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
      "epss": 0.00393
+    },
+    {
+     "cve": "CVE-2026-141111",
+     "nota": 9.3,
+     "cvss": "4.0",
+     "publicado": "2026-12-10",
+     "kev": null,
+     "corrigido_em": [],
+     "resumo": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.4",
+     "epss": null
+    },
+    {
+     "cve": "CVE-2026-141112",
+     "nota": 9.3,
+     "cvss": "4.0",
+     "publicado": "2026-12-10",
+     "kev": null,
+     "corrigido_em": [],
+     "resumo": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.4",
+     "epss": null
+    },
+    {
+     "cve": "CVE-2026-141113",
+     "nota": 9.3,
+     "cvss": "4.0",
+     "publicado": "2026-12-10",
+     "kev": null,
+     "corrigido_em": [],
+     "resumo": "Out-of-bounds write vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 ",
+     "epss": null
+    },
+    {
+     "cve": "CVE-2026-141120",
+     "nota": 8.8,
+     "cvss": "4.0",
+     "publicado": "2026-12-10",
+     "kev": null,
+     "corrigido_em": [],
+     "resumo": "Out-of-bounds read vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 a",
+     "epss": null
     },
     {
      "cve": "CVE-2026-107411",
@@ -22305,6 +22295,56 @@
      "epss": 0.00393
     },
     {
+     "cve": "CVE-2026-141115",
+     "nota": 8.7,
+     "cvss": "4.0",
+     "publicado": "2026-12-10",
+     "kev": null,
+     "corrigido_em": [],
+     "resumo": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.4",
+     "epss": null
+    },
+    {
+     "cve": "CVE-2026-141116",
+     "nota": 8.7,
+     "cvss": "4.0",
+     "publicado": "2026-12-10",
+     "kev": null,
+     "corrigido_em": [],
+     "resumo": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.4",
+     "epss": null
+    },
+    {
+     "cve": "CVE-2026-141117",
+     "nota": 8.7,
+     "cvss": "4.0",
+     "publicado": "2026-12-10",
+     "kev": null,
+     "corrigido_em": [],
+     "resumo": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.4",
+     "epss": null
+    },
+    {
+     "cve": "CVE-2026-141118",
+     "nota": 8.7,
+     "cvss": "4.0",
+     "publicado": "2026-12-10",
+     "kev": null,
+     "corrigido_em": [],
+     "resumo": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.4",
+     "epss": null
+    },
+    {
+     "cve": "CVE-2026-141121",
+     "nota": 8.7,
+     "cvss": "4.0",
+     "publicado": "2026-12-10",
+     "kev": null,
+     "corrigido_em": [],
+     "resumo": "Vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 and before 13.1-64.4",
+     "epss": null
+    },
+    {
      "cve": "CVE-2026-111336",
      "nota": 8.3,
      "cvss": "4.0",
@@ -22315,54 +22355,14 @@
      "epss": 0.00346
     },
     {
-     "cve": "CVE-2026-120866",
-     "nota": 7.7,
+     "cve": "CVE-2026-141119",
+     "nota": 8.3,
      "cvss": "4.0",
-     "publicado": "2026-11-13",
+     "publicado": "2026-12-10",
      "kev": null,
      "corrigido_em": [],
-     "resumo": "Memory overflow / improper handling in BGP dynamic routing can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
-     "epss": 0.00171
-    },
-    {
-     "cve": "CVE-2026-111333",
-     "nota": 6.9,
-     "cvss": "4.0",
-     "publicado": "2026-11-13",
-     "kev": null,
-     "corrigido_em": [],
-     "resumo": "Memory overflow in an authentication request can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
-     "epss": 0.00192
-    },
-    {
-     "cve": "CVE-2026-111335",
-     "nota": 6.9,
-     "cvss": "4.0",
-     "publicado": "2026-11-13",
-     "kev": null,
-     "corrigido_em": [],
-     "resumo": "Improper request handling can lead to a denial-of-service / reboot-loop condition in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
-     "epss": 0.00166
-    },
-    {
-     "cve": "CVE-2026-111338",
-     "nota": 6.9,
-     "cvss": "4.0",
-     "publicado": "2026-11-13",
-     "kev": null,
-     "corrigido_em": [],
-     "resumo": "Sensitive authentication material written to a log file in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
-     "epss": 0.00173
-    },
-    {
-     "cve": "CVE-2026-111339",
-     "nota": 6.9,
-     "cvss": "4.0",
-     "publicado": "2026-11-13",
-     "kev": null,
-     "corrigido_em": [],
-     "resumo": "Memory overflow in Application Firewall data decompression/inspection can lead to unpredictable or erroneous behavior or Denial of Service in Citrix NetScaler ADC and Citrix NetScaler Gateway.",
-     "epss": 0.00149
+     "resumo": "Out-of-bounds write vulnerability in Citrix NetScaler ADC and Citrix NetScaler Gateway. This issue affects NetScaler ADC: before 14.1-73.64, before 13.1-64.43, before 14.1-73.64 FIPS, and before 13.1-37.296 FIPS and NDcPP; NetScaler Gateway: before 14.1-73.64 ",
+     "epss": null
     }
    ],
    "decisao": {
@@ -22420,9 +22420,9 @@
    "bibliotecas": [],
    "linhas": {},
    "referencias": [],
-   "revisao": "7f87fac5b098",
+   "revisao": "422cc2dc4546",
    "coletado_em": "2026-11-25",
-   "atualizado_em": "2026-11-27"
+   "atualizado_em": "2026-12-11"
   },
   {
    "id": "cisco-esa-76519",
@@ -22451,7 +22451,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.06616,
-    "epss_percentil": 0.94099,
+    "epss_percentil": 0.94109,
     "epss_cve": "CVE-2026-76519"
    },
    "resumo": "Falha de travessia de diretório (path traversal) permite a um atacante remoto, sem login, gravar arquivos arbitrários no sistema operacional do gateway (AsyncOS).",
@@ -22551,7 +22551,7 @@
     "prioridade_ubuntu": null,
     "rotulo": null,
     "epss": 0.01822,
-    "epss_percentil": 0.7972,
+    "epss_percentil": 0.79754,
     "epss_cve": "CVE-2026-103406"
    },
    "resumo": "Um atacante remoto executa comandos como root no Session Smart Router ou Conductor por meio de um ID de minion Salt forjado.",
