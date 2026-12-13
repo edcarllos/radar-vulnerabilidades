@@ -1,18 +1,12 @@
 {
- "gerado_em": "2026-12-11T23:51-03:00",
+ "gerado_em": "2026-12-12T22:56-03:00",
  "coleta": {
-  "id": "2026-12-11T23:51-03:00",
-  "data": "2026-12-11",
+  "id": "2026-12-12T22:56-03:00",
+  "data": "2026-12-12",
   "kev_versao": "2026.12.11",
   "itens_total": 89,
   "novos": [],
-  "alterados": [
-   "libzstd-124851",
-   "postgresql-2026-11",
-   "dns-bind-unbound-pdns",
-   "nvd-glpi",
-   "nvd-nextcloud"
-  ],
+  "alterados": [],
   "janela_nvd_dias": 90,
   "produtos_sem_cve": [
    "nvd-jupyterhub",
@@ -24,55 +18,42 @@
    "nvd-sigaa-sei",
    "nvd-sei"
   ],
-  "cves_novos": [
-   {
-    "item": "nvd-glpi",
-    "cve": "CVE-2026-150131",
-    "nota": 5.3,
-    "kev": null
-   },
-   {
-    "item": "nvd-nextcloud",
-    "cve": "CVE-2026-150204",
-    "nota": 7.1,
-    "kev": null
-   }
-  ],
+  "cves_novos": [],
   "historico": {
    "deb12": {
     "rel": "deb12",
     "codinome": "bookworm",
-    "data": "2026-12-11",
-    "pacotes_com_cve": 3388,
-    "confirmados": 3929,
+    "data": "2026-12-12",
+    "pacotes_com_cve": 3390,
+    "confirmados": 3931,
     "sem_distincao": 0,
-    "adiados": 5287,
+    "adiados": 5311,
     "em_triagem": 135,
-    "cves_abertos": 9248,
+    "cves_abertos": 9274,
     "cves_kev_abertos": 26,
     "kernels": [],
     "arquivo": "indices/idx-deb12.txt",
-    "bytes": 3700626
+    "bytes": 3702075
    },
    "deb13": {
     "rel": "deb13",
     "codinome": "trixie",
-    "data": "2026-12-11",
-    "pacotes_com_cve": 3406,
-    "confirmados": 2462,
+    "data": "2026-12-12",
+    "pacotes_com_cve": 3407,
+    "confirmados": 2482,
     "sem_distincao": 0,
-    "adiados": 4580,
+    "adiados": 4627,
     "em_triagem": 140,
-    "cves_abertos": 7168,
+    "cves_abertos": 7235,
     "cves_kev_abertos": 9,
     "kernels": [],
     "arquivo": "indices/idx-deb13.txt",
-    "bytes": 3878833
+    "bytes": 3882303
    },
    "u2004": {
     "rel": "u2004",
     "codinome": "focal",
-    "data": "2026-12-11",
+    "data": "2026-12-12",
     "pacotes_com_cve": 1127,
     "confirmados": 0,
     "sem_distincao": 0,
@@ -138,7 +119,7 @@
    "u2204": {
     "rel": "u2204",
     "codinome": "jammy",
-    "data": "2026-12-11",
+    "data": "2026-12-12",
     "pacotes_com_cve": 2856,
     "confirmados": 2763,
     "sem_distincao": 0,
@@ -212,8 +193,8 @@
    "u2404": {
     "rel": "u2404",
     "codinome": "noble",
-    "data": "2026-12-11",
-    "pacotes_com_cve": 2712,
+    "data": "2026-12-12",
+    "pacotes_com_cve": 2717,
     "confirmados": 1384,
     "sem_distincao": 0,
     "adiados": 2066,
@@ -275,13 +256,13 @@
      "linux-xilinx"
     ],
     "arquivo": "indices/idx-u2404.txt",
-    "bytes": 5234270
+    "bytes": 5296483
    },
    "u2604": {
     "rel": "u2604",
     "codinome": "resolute",
-    "data": "2026-12-11",
-    "pacotes_com_cve": 2542,
+    "data": "2026-12-12",
+    "pacotes_com_cve": 2550,
     "confirmados": 1109,
     "sem_distincao": 0,
     "adiados": 654,
@@ -306,7 +287,7 @@
      "linux-vmware"
     ],
     "arquivo": "indices/idx-u2604.txt",
-    "bytes": 2683452
+    "bytes": 2789564
    }
   },
   "candidatos": [
@@ -492,24 +473,6 @@
     "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
    },
    {
-    "fonte": "CISA KEV",
-    "data": "2026-11-27",
-    "cves": [
-     "CVE-2026-120705"
-    ],
-    "titulo": "OSGeo GeoServer: OSGeo GeoServer XML Injection Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-   },
-   {
-    "fonte": "CISA KEV",
-    "data": "2026-11-27",
-    "cves": [
-     "CVE-2026-129243"
-    ],
-    "titulo": "OSGeo GeoServer: OSGeo GeoServer Incorrect Authorization Vulnerability",
-    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-   },
-   {
     "fonte": "CAIS/RNP",
     "data": "2026-11-26",
     "cves": [],
@@ -583,24 +546,19 @@
   },
   "fontes_estado": [
    {
-    "fonte": "Ubuntu (páginas de CVE)",
-    "estado": "falhou nesta coleta",
-    "copia": null
-   },
-   {
     "fonte": "CISA KEV",
     "estado": "em dia",
-    "copia": "2026-12-11T23:47-03:00"
+    "copia": "2026-12-12T22:30-03:00"
    },
    {
     "fonte": "Debian Security Tracker",
     "estado": "em dia",
-    "copia": "2026-12-11T23:47-03:00"
+    "copia": "2026-12-12T22:30-03:00"
    },
    {
     "fonte": "Avisos DSA/DLA",
     "estado": "em dia",
-    "copia": "2026-12-11T23:47-03:00"
+    "copia": "2026-12-12T22:30-03:00"
    },
    {
     "fonte": "Ubuntu OVAL",
@@ -614,8 +572,8 @@
    },
    {
     "fonte": "Avisos USN",
-    "estado": "falhou nesta coleta",
-    "copia": "2026-12-11T23:49-03:00"
+    "estado": "em dia",
+    "copia": "2026-12-12T22:31-03:00"
    },
    {
     "fonte": "FIRST EPSS",
@@ -625,32 +583,32 @@
    {
     "fonte": "CAIS/RNP",
     "estado": "em dia",
-    "copia": "2026-12-11T23:48-03:00"
+    "copia": "2026-12-12T22:30-03:00"
    },
    {
     "fonte": "CTIR Gov",
-    "estado": "em dia",
+    "estado": "falhou nesta coleta",
     "copia": "2026-12-11T23:48-03:00"
    },
    {
     "fonte": "TrueNAS (avisos)",
-    "estado": "falhou nesta coleta",
-    "copia": "2026-12-10T23:53-03:00"
+    "estado": "em dia",
+    "copia": "2026-12-12T22:31-03:00"
    },
    {
     "fonte": "Red Hat (dados de segurança)",
     "estado": "em dia",
-    "copia": "2026-12-11T23:51-03:00"
+    "copia": "2026-12-12T22:55-03:00"
    },
    {
     "fonte": "Microsoft (Security Update Guide)",
     "estado": "em dia",
-    "copia": "2026-12-11T23:51-03:00"
+    "copia": "2026-12-12T22:55-03:00"
    },
    {
     "fonte": "NVD (produtos)",
     "estado": "em dia",
-    "copia": "2026-12-11T23:50-03:00"
+    "copia": "2026-12-12T22:33-03:00"
    }
   ],
   "fontes": [
@@ -1687,24 +1645,6 @@
     "CVE-2026-61500"
    ],
    "titulo": "Rejetto HTTP File Server (HFS): Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-  },
-  {
-   "fonte": "CISA KEV",
-   "data": "2026-11-27",
-   "cves": [
-    "CVE-2026-120705"
-   ],
-   "titulo": "OSGeo GeoServer: OSGeo GeoServer XML Injection Vulnerability",
-   "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
-  },
-  {
-   "fonte": "CISA KEV",
-   "data": "2026-11-27",
-   "cves": [
-    "CVE-2026-129243"
-   ],
-   "titulo": "OSGeo GeoServer: OSGeo GeoServer Incorrect Authorization Vulnerability",
    "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
   },
   {
@@ -2768,6 +2708,23 @@
  ],
  "avisos_truenas": [
   {
+   "titulo": "Linux Kernel TCP Use-After-Free — Use-After-Rebirth (CVE-2026-143204, CVE-2026-143466)",
+   "data": "2026-12-10",
+   "url": "https://www.truenas.com/docs/scale/25.04/scale/impact-statements/cve-2026-143204-use-after-rebirth/",
+   "cves": [
+    "CVE-2026-143204",
+    "CVE-2026-143466"
+   ]
+  },
+  {
+   "titulo": "Linux Kernel Reuseport Classic BPF Use-After-Free (CVE-2026-52910)",
+   "data": "2026-12-10",
+   "url": "https://www.truenas.com/docs/scale/25.04/scale/impact-statements/cve-2026-52910-reuseport-cbpf/",
+   "cves": [
+    "CVE-2026-52910"
+   ]
+  },
+  {
    "titulo": "Samba Security Release of December 2026 (CVE-2026-120972, -126983, -120378, -110538)",
    "data": "2026-12-10",
    "url": "https://www.truenas.com/docs/scale/25.04/scale/impact-statements/samba-2026-december-security-release/",
@@ -2904,18 +2861,6 @@
    "titulo": "Security Report for TrueNAS SCALE 22.12.0",
    "data": "2022-12-13",
    "url": "https://www.truenas.com/docs/scale/25.04/articles/2022-12-13-security-report-scale-22.12.0/",
-   "cves": []
-  },
-  {
-   "titulo": "Security Report for TrueNAS 13.0-U3",
-   "data": "2022-11-01",
-   "url": "https://www.truenas.com/docs/scale/25.04/articles/2022-11-01-security-report-13.0-u3/",
-   "cves": []
-  },
-  {
-   "titulo": "Security Report for TrueNAS SCALE 22.02.4",
-   "data": "2022-09-20",
-   "url": "https://www.truenas.com/docs/scale/25.04/articles/2022-09-20-security-report-scale-22.02.4/",
    "cves": []
   }
  ],
