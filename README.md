@@ -1,5 +1,7 @@
 # Radar de Vulnerabilidades
 
+> **Aposentado em 14/12/2026.** O Radar agora é a v2: https://radar.esantos.info ([repositório edcarllos/radar](https://github.com/edcarllos/radar)). O endereço antigo do painel redireciona para lá, a coleta diária parou e os scripts, os índices e a issue de candidatos deixaram de ser atualizados. A curadoria (`itens.json`, `criticidade.json`, `categorias-kev.json`) passou para a [pasta `curadoria/` da v2](https://github.com/edcarllos/radar/tree/main/curadoria): propostas de item entram lá. Este repositório fica para consulta, com o histórico das coletas na branch `dados`.
+
 Painel público e gratuito com as falhas de segurança **exploradas ou urgentes** em software comum em instituições de ensino e pesquisa: Debian e Ubuntu, PHP, servidores web, e-mail, bancos de dados, Moodle, WordPress, Drupal, GLPI, OJS, DSpace, GitLab, VPN, virtualização e outros.
 
 **Painel:** https://edcarllos.github.io/radar-vulnerabilidades/

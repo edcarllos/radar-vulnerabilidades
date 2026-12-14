@@ -1,5 +1,7 @@
 # Como contribuir
 
+> **Aposentado em 14/12/2026.** O Radar agora é a v2: https://radar.esantos.info ([repositório edcarllos/radar](https://github.com/edcarllos/radar)). O endereço antigo do painel redireciona para lá, a coleta diária parou e os scripts, os índices e a issue de candidatos deixaram de ser atualizados. A curadoria (`itens.json`, `criticidade.json`, `categorias-kev.json`) passou para a [pasta `curadoria/` da v2](https://github.com/edcarllos/radar/tree/main/curadoria): propostas de item entram lá. Este repositório fica para consulta, com o histórico das coletas na branch `dados`.
+
 Obrigado por ajudar. Os scripts do Radar rodam como root em servidores de outras pessoas. Por isso:
 - toda mudança passa por pull request;
 - todo pull request precisa da revisão de um mantenedor;
