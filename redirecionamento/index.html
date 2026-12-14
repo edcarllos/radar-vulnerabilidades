@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Radar de Vulnerabilidades: novo endereço</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://radar.esantos.info/pt/">
+<script>
+// As abas da v1 (#hoje, #itens...) vão para a página equivalente da v2; o resto vai para o início.
+(function () {
+  var aba = (location.hash || "").slice(1);
+  var destino = { exploradas: "exploradas", itens: "itens", relatorio: "relatorio", sobre: "sobre",
+                  aprender: "sobre", historico: "fontes", sistema: "fontes" }[aba];
+  location.replace("https://radar.esantos.info/pt/" + (destino || ""));
+})();
+</script>
+<meta http-equiv="refresh" content="0; url=https://radar.esantos.info/pt/">
+</head>
+<body>
+<p>O Radar de Vulnerabilidades mudou para <a href="https://radar.esantos.info/pt/">radar.esantos.info</a>.</p>
+<p lang="en">The Vulnerability Radar has moved to <a href="https://radar.esantos.info/en/">radar.esantos.info</a>.</p>
+</body>
+</html>

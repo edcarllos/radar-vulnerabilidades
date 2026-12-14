@@ -1,0 +1,43 @@
+# Radar de Vulnerabilidades (v1): aposentado em 14/12/2026. O Pages só redireciona para a v2,
+# https://radar.esantos.info (repositório edcarllos/radar). A coleta diária (coleta.yml) foi removida.
+name: Redirecionamento
+
+on:
+  push:
+    branches: [main]
+    paths: [redirecionamento/**, .github/workflows/redirecionamento.yml]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  montar:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      pages: read   # configure-pages lê a configuração do site
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: redirecionamento
+
+  publicar:
+    needs: montar
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5
